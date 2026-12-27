@@ -18,9 +18,9 @@ Backfill and enrich **podcast** episodes that exist on YouTube (and usually Spot
 
 | Status | Episodes |
 |--------|----------|
-| **Exemplar summaries complete** | 296, 297, 298, 299 |
+| **Exemplar summaries complete** | 296, 297, 298, 299, 302 |
 | **Complete (transcript unavailable — metadata + handoff only)** | 300 |
-| **Skeleton only** (Spotify/YouTube shell; empty summaries) | 302, 303, 304 (×2), 306–311 |
+| **Skeleton only** (Spotify/YouTube shell; empty summaries) | 303, 304 (×2), 306–311 |
 | **Site already had posts before this effort** | ≤295 |
 
 **YouTube numbering gaps:** 301 and 305 do not appear on the channel. **Duplicate #304:** two different videos—use separate permalinks (see below).

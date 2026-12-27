@@ -9,14 +9,42 @@ image: assets/images/302-title-card.jpg
 
 == YouTube Summary
 
+A looser, stream-style BlahCade: Chris and Jared wrestle with broadcast audio and vision switching, then Jared recaps Brisbane Pinball Masters (BPAC; long waits, three owned machines on the floor, highlights like Barrels of Fun’s _Winchester Haunted House_ and a tuned Bally _Black Belt_).
 
+Chris spotlights his weekly YouTube mixtape playlists, demos two free Steam pre-releases from Discord tips—_Fallosophy_ and _Cult of Pin_—and keeps asking whether each counts as pinball. The back half runs through Steam Machine and Steam Frame pricing versus Meta Quest, *Pinball FX* VR’s upcoming Williams pack and arcade space limits, and a live-chat brainstorm of dream licenses after Zen’s Facebook poll.
 
 I WANT ONE!::
 Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
 
 == Episode summary (AI-generated)
 
+Jared — Brisbane Pinball Masters (BPAC)::
+* *Schedule:* Multi-day event (Wednesday–Sunday); Jared qualified in B division—mostly waiting (~80%) versus playing short four-player rounds on EM through modern Sterns (~220 players, three machines per round).
+* *Winchester Haunted House:* Rare Barrels of Fun cabinet (1 of 500) flown in; Pepper’s Ghost-style rear illusion, _Batman '66_-like turntable integration; hard to get time on during charity free-play night due to hogging.
+* *Surprise favorite:* Bally _Black Belt_—top flipper/ramp combo loop; bespoke cabinet art helped it win best of show; returning for Hiker Cup.
+* *Letdown:* Sega-era _Godzilla_—multiball-heavy, shallow rules, weak art; fine if it does not return.
+* *Target Alpha (_El Dorado_):* Satisfying setup versus Jared’s slightly steep home machine; Chris’s cupped inserts and mylar slingshot tuning noted.
 
+Chris — mixtape playlist project::
+* *YouTube playlists:* Chris posts a curated mixtape playlist every Sunday (rare tracks often still on YouTube); discussion thread on BlahCade Discord under mixtape playlist.
+
+“Is it pinball?” — Steam demos::
+* *_Fallosophy_ (demo):* Vertical trigger-only “fail upward” platformer; metal flippers, no rubber bounce, no checkpoints; hosts and chat lean **not pinball**—punishing platformer closer to _Getting Over It_ / hyper-bounce runners; Chris would not buy.
+* *_Cult of Pin_ (demo):* Roguelike advertised as pinball—one demo table, eyeball blockers, three-hit activations, acts/bosses, blessings/curses, shop metaprogression, speedrun timer (~22 minutes Chris vs ~4 minute leaderboard); gravity-flip and elastic-chain boss tricks; tip shots feel harsh; demo glitch at end; compared below _Xenotilt_ but worth trying—hosts call it **pinball-ish** roguelike with video-game physics.
+* *Genre tangents:* _Yoku’s Island Express_ as platformer-with-flippers; _Demon’s Tilt_ as “real” digital pinball; wish for _Flipnic_ PS1-style revival; YouTube builder 3D-printing non-scale _Space Cadet_ cabinet.
+
+Chat sidebar::
+* *Projector pinball:* Ceiling projector “cabinet mode” and plywood playfield rig brainstorm for viewers without cabinet space; VR as alternative.
+
+Steam hardware & VR economics::
+* *Steam Machine:* ~$1,049 (512 GB) / ~$1,250 (2 TB) US—pre-tuned game profiles versus DIY PC debate.
+* *Steam Frame guess:* Community band ~$900–1,100 US; Valve unlikely to undercut Quest 3 (~$599 US after price hike); Zen has not confirmed *Pinball FX* VR support.
+* *Pinball-only VR budget:* Chris sketches ~$600 X-Arcade haptics rig + strap/batteries + ~$1,000 headset + ~$120 tables—roughly $1,700+ US versus similar Quest path; Jared notes ~AUD $2,500 all-in expectations locally.
+
+Pinball FX VR & community wishlist::
+* *Williams pack:* Hosts expect _Diner_, _Comet_, _Fire_ news; frustration that new tables force older ones “into the void” in the FXVR arcade—want floor-based loading instead.
+* *Port wishlist:* More Zen originals in VR (_Epic Quest_, Universal/Jaws tables, etc.); Chris wants FXVR to feel mechanically plausible like a real machine (light count caps ~120 vs modern Stern/JJP).
+* *Zen Facebook prompt:* Live-chat themes included *Akira*, *Cowboy Bebop*, *Ghost in the Shell*, *Fifth Element* / ’90s sci-fi (*Men in Black*, *The Matrix* bullet-time multiball), *Beavis and Butt-Head* (Mike Judge VO), *Office Space*, *Futurama*, DC alongside Marvel, D&D progression, music tables, and joke picks (_Dukes of Hazzard_ flag debate, *Smokey and the Bandit*, etc.).
 
 == Chat on Discord
 
