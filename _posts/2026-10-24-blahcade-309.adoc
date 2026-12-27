@@ -9,14 +9,56 @@ image: assets/images/309-title-card.jpg
 
 == YouTube Summary
 
+After a quick VPX-on-4KP wrap (300+ tables, duplicate-build fatigue), the episode is a **hands-on first look** at X-Arcade’s Zen-licensed **Arcade2TV Pinball FX Edition**—the Pinball Expo unit shipped straight to Jared while Chris still waits on the **XR MAX**.
 
+Jared walks the deck swap from **Arcade2TV-XR**, USB-C audio/charging, Hall-effect flippers, and haptics that finally sell Chris on solenoid feedback—plus where *Pinball FX* VR builds still block a fair hardware verdict (upper flippers, deep Zen integration).
 
 I WANT ONE!::
 Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
 
 == Episode summary (AI-generated)
 
+VPX library sidebar (Chris)::
+* *Too many tables:* ~300+ on the 4KP; scrolling paralysis; deleting redundant builds (e.g. multiple _Flight 2000_ mods).
+* *Fan originals:* _Bad Girls from Space_ retheme with over-loud AI-ish rock loop; community layout remix culture praised.
+* *MAME add-on:* Same *Table Manager* author enabled arcade ROM loading (dual-stick titles excluded).
 
+Arcade2TV Pinball FX Edition — overview::
+* *What it is:* Co-branded **Pinball FX** controller (Expo demo → Jared review unit); same outer shell/pedestal as **Arcade2TV-XR**—slide-off deck upgrade, new wiring harness, unified power (no separate 5 V panel plug).
+* *Zen tie-in:* Officially licensed with *Zen Studios*; prominent **Pinball FX** marquee (optional plain X-Arcade branding planned); production deck adds **eight** front buttons (4×4 stack) after Expo feedback—was six.
+* *Pricing position:* Hosts cite site pricing—**below** standalone XR and well under **XR MAX** (~$649 with pedestal); pinball-first buyers vs jack-of-all-trades MAX.
+
+Connectivity & modes::
+* *USB-C to Quest:* Direct tether replaces dongle for *FXVR*; low-latency audio over USB (no 3.5 mm jack required); headset charging pass-through from same brick (24 V / 5 A supply).
+* *Rotary selectors + LEDs:* Visible mode for **W** (wide/keyboard — *Pinball FX*), **X** (XInput — *Star Wars* etc.), **C** (console); dongle still bundled for 2.4 GHz / non-FX titles.
+* *Front 3.5 mm:* Treated as audio **out** (subwoofer/studio monitors) while haptics stay on USB path; top panel **aux in** for legacy wireless audio setup.
+
+Hardware (Jared impressions)::
+* *Smaller trackball* than XR (half arcade size) but smooth; RGB on buttons/trackball (alpha: side LEDs not synced); green **launch** button visible in headset.
+* *Spinners:* Long-spin bearings (Tank Stick–class); front **fire** button placement defended (*Black Rose*, Stern apron layouts, VPX future-proofing).
+* *Three side buttons:* All programmable—nudge/tilt on press builds; accessibility (one-hand flippers + launch); repositionable like XR buttons.
+* *Hall-effect flippers:* Analog-stage design from host feedback; stiffer spring, resistance closer to real contacts; stage-flip firmware gated (Jared awaiting permissioned beta).
+* *Plunger module:* Pre-assembled on Expo unit; slightly proud fit on prototype—plays like production XR plunger.
+* *No touch strip:* Physical buttons only—better for blind VR vs XR matrix pad.
+
+Audio & haptics::
+* *USB routing:* Noticeably clearer than 3.5 mm / old speakers; Chris’s Quest haptic spreadsheet ignored—stock FX deck still impresses.
+* *Rear trims:* High/mid/low knobs + green “latch” routes audio through haptic sub-amp; spatial thumps (_Twilight Zone_ pops, outlanes) convinced Chris to leave solenoids on.
+* *Master power switch* on unit (no yanking cable); firmware updates via USB config tool (no opening panel).
+
+Software caveats (not hardware)::
+* *Upper flippers broken* across FX tables with X-Arcade—hosts blame Zen regression (Expo custom build vs prod drift), not X-Arcade hardware.
+* *Wish list for Zen:* Full *FX* remapping UI (MagnaSave, nudge, dual flipper buttons); stage flip; fold *Star Wars VR* / classics into one integrated app; first-class X-Arcade profile on flat *Pinball FX* too.
+
+BlahCade + X-Arcade design input (2025)::
+* *Timeline:* Conversations from **Nov 2025** while XR engineering sample was in hand; wish lists: one-cable power/audio, centered flipper palm rest, three side buttons, thumb-accessible powers, USB charging ports, chrome/black aesthetic, plunger + spinner placement.
+* *Rejected / deferred:* On-deck button label overlays; “BlahCade edition” name; launch button beside plunger (ergonomics).
+* *Mel Kirk interview:* Audience Mel questions banked; hosts still want Zen titles **Smash, Marry, Kill** with Mel.
+
+FX vs MAX buyer guide::
+* *FX deck:* Pinball-only focus; cheaper; doubles as VPX-friendly layout if Zen/programmers catch up.
+* *MAX:* Tank Stick feature set + MAME; $50 spinner upsell comparison—fight-game guard buttons removable for purists.
+* *Upgrade path:* Existing XR pedestal reused; optional FX marquee panel / cable TBD in final kit.
 
 == Chat on Discord
 

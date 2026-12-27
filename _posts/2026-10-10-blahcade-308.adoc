@@ -9,14 +9,50 @@ image: assets/images/308-title-card.jpg
 
 == YouTube Summary
 
+Chris continues his **VPX standalone** binge on the Legends 4KP—about 250 community tables in two weeks on top of Zen and AtGames installs—and asks Jared how many *physical* games stay fun before a home collection becomes showroom theatre.
 
+The meat of the episode is a self-imposed experiment: install **Visual Pinball X in VR on Quest 3** (target: VPW *Lord of the Rings Valinor Edition*) using only **ChatGPT** and **Gemini**, no tutorial binges—plus a side quest on how recycled layouts and sound design make the same playfield feel amazing or awful.
 
 I WANT ONE!::
 Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
 
 == Episode summary (AI-generated)
 
+4KP VPX library update::
+* *Scale:* ~**250** VPX tables installed in ~two weeks (Bally/Williams/Data East/Gottlieb largely complete); **300+** tables total counting ~120 Zen/AtGames packs; VP Universe free tier **25 downloads/day** throttle.
+* *Curation:* Chris skips ugly fan builds; keeps oddities (e.g. _Super Mario Brothers Mushroom World_) as “guest picks” despite weak design—digital space is cheap vs a 10-machine route.
 
+How many pins is enough?::
+* *Jared:* ~**10** rotating home machines if space were unlimited—roughly the scope of original _Pinball FX_ Williams set; daily play-through of 10 games ≈ an hour.
+* *Chris:* **6–10** machines express taste before collecting for visitors’ envy; six spread across route + garage + inbound container still feels meaningful.
+* *Arcade bar:* Jared happy at **10–15** on site (Netherworld); Chris wants **20–25** for a “real” arcade.
+
+Zen vs VPX on hardware::
+* *Head-to-head:* Chris re-downloaded Zen tables to compare—still prefers **Zen** visuals/physics on 4KP overall.
+* *Addams Family variants:* **JP Salas** build—crisp, efficient; **VPW** (“definitive”) heavier, muddier at 60 FPS on board; Zen release wins polish in Chris’s A/B.
+* *Gottlieb on 4KP:* VPX ports beat FarSight versions Chris tried (aspect ratio, ball scale); *Haunted House* yes, *Black Hole* not in pack.
+* *Community wish:* Open Zen originals to fan **Serum** color-DMD files (already sourcing backglasses on VPX)—licensing is internal so no licensor backlash.
+
+Layout recycling & theming::
+* *Beavis and Butt-Head* fan table on _Class of 1812_ bones—hilarious callouts make Chris play a layout he hates in real life.
+* *Beatles* (Stern) vs _Sea Witch_—identical bones, “premium” art fails; _Sea Witch_ wins every time.
+* *Jack’s Open* (EM) vs *Jack’s To Open*—same layout seven years apart; EM stays, solid-state goes to the delete pile.
+* *Eight Ball Deluxe* lineage → _Sharky’s Shootout_ (Struggle Street Stern) same family tree.
+* *Gottlieb audio:* _El Dorado_ / _Jungle Hunt_ sharing Casino-chip misery; Jared cites _Force II_, _Time Line_, _Pink Panther_ vs recycled _Caveman_ beeps—era limits, not laziness alone.
+
+Quest 3 VPX VR via AI (Chris’s saga)::
+* *Prompt:* Step-by-step VR for **VPX** on **Meta Quest 3**, one table: **VPW LOTR Valinor Edition**; refused YouTube/forums; thumbnail deliberately “AI slop.”
+* *ChatGPT:* Picked **BGFX64** executable among ~11 VPX binaries—ROM wouldn’t load; hallucinated preference paths; **free tier** token limits spread across days; “balls falling through trough” red herring (monitor refresh myth).
+* *Gemini:* Says wrong build—switch to **GL64**; flat test finally runs ROM.
+* *VR stack:* Meta Link → VPX launches **SteamVR** (unwanted overhead); no **Virtual Desktop** ($25)—AI keeps insisting; table renders across the room, **Quest controllers** not mapped despite Steam “Xbox 360” binding jargon.
+* *Partial win:* **USB-wired X-Arcade** + custom key binds (VPX recentre/height keys vs _Pinball FX_ auto-align); plays LOTR VR room (**Gandalf/Balrog**) in headset; **Serum** color DMD stuck at 4-color mode—folder AI said to create didn’t behave.
+* *Verdict:* “Not easy” learning curve—needs front end, PUP packs (_Tron_), plunger/nudge XInput path unresolved; fun tech demo, daily driver remains **Pinball FX** / Zen.
+* *Audience ask:* Better curated guide than geocities-style VP links; dream **Table Manager**-style pack for Quest VR with working X-Arcade defaults.
+
+Community & upcoming shows::
+* *Mel questions:* Discord/YouTube bucket full for **State of Zen** (plus host list); pitch **Smash, Marry, Kill** with Zen tables for Mel.
+* *SMK:* Round **3** teased on Pinside **201–300** deep cuts.
+* *Pinball Expo (Chicago):* X-Arcade at show with **XR MAX** and unreleased hardware tease; AtGames **4K “X”** rumored **144 FPS** on *same* CPU as 4KP—hosts skeptical vs community wanting VPX graphics headroom, not refresh marketing.
 
 == Chat on Discord
 
