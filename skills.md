@@ -19,7 +19,8 @@ Backfill and enrich **podcast** episodes that exist on YouTube (and usually Spot
 | Status | Episodes |
 |--------|----------|
 | **Exemplar summaries complete** | 296, 297, 298, 299 |
-| **Skeleton only** (Spotify/YouTube shell; empty summaries) | 300, 302, 303, 304 (×2), 306–311 |
+| **Complete (transcript unavailable — metadata + handoff only)** | 300 |
+| **Skeleton only** (Spotify/YouTube shell; empty summaries) | 302, 303, 304 (×2), 306–311 |
 | **Site already had posts before this effort** | ≤295 |
 
 **YouTube numbering gaps:** 301 and 305 do not appear on the channel. **Duplicate #304:** two different videos—use separate permalinks (see below).
@@ -226,3 +227,5 @@ Spotify embeds for 296–311 (except YouTube-only three) are already committed o
 ## Handoff checklist
 
 Update the **Current progress** table at the top when an episode is finished. Note any transcript failures, disputed table names (e.g. auto-caption “Bouncing Around”), or open questions for Jared/Chris.
+
+**Open:** Episode **300** (`-6NJsDWK0Zg`) — YouTube still returned `LIVE_STREAM_OFFLINE` / no caption tracks when show notes were written; post documents that gap explicitly. Re-uplift from transcript if the replay gains captions.
