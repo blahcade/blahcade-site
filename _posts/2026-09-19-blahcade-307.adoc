@@ -9,14 +9,56 @@ image: assets/images/307-title-card.jpg
 
 == YouTube Summary
 
+The hosts open with a call for *State of Zen 2026* questions for Mel Kirk (YouTube or Discord—lawsuit topics off the table), then handle **comments on air** about X-Arcade XR MAX buyers feeling like beta testers and UK import paths.
 
+Chris walks fresh **Zen vs AtGames** filing highlights (unredacted-then-redacted contract pages, counterclaim) and his hands-on with **VPX standalone** on the Legends 4KP—community *Table Manager*, curated VP Universe downloads, and how visuals compare to official Zen tables. The back half is **Smash, Marry, Kill** round 2 on Pinside ranks **101–200** (recorded without live chat).
 
 I WANT ONE!::
 Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
 
 == Episode summary (AI-generated)
 
+State of Zen 2026 (Mel Kirk)::
+* *Audience questions:* Confirmed Mel interview; hosts want curated questions via YouTube comments or Discord *Show Ideas* thread (*Questions for State of Zen 2026*).
+* *Off limits for Mel:* Active **Zen vs AtGames** lawsuit—AtGames/Zen partnership litigation will not be proposed to Mel on air.
 
+Comments on air (XR MAX follow-up)::
+* *“Beta tester” backlash:* Chris frames the white **Arcade2TV-XR** as product iteration (Tank Stick line consolidation), not a deliberate beta program—pinball community feedback drove flipper-button upgrades on the MAX.
+* *Upgrade advice:* Fence-sitters told to buy the MAX pre-order (~$50 over prior XR bundle) rather than modding the old unit.
+* *UK shipping:* Suggest buying through X-Gaming directly (or regional import partner—Australia cited) rather than waiting on Amazon UK.
+
+Zen vs AtGames lawsuit (filing chatter)::
+* *Unredacted window:* Contract excerpts briefly public; community (e.g. Kevgret) broke down payment-on-time clauses, Zen’s annual audit right (reportedly refused), marketing final approval, and chipset/spec obligations on AtGames to fix performance.
+* *Non-monetary clause:* Hosts note language barring suing for damages on dissolution—AtGames framing suit as contract *fulfillment* (remaining table SKUs) vs pure breach damages.
+* *Leak list:* ~13 Zen/AtGames titles from original partnership paperwork cited (*Judge Dredd*, *Dirty Harry*, *The Shadow*, *Terminator 2*, etc.); **Revenge from Mars** stood out as unexpected (Pinball 2000 / new emulation stack debate).
+
+VPX standalone on Legends 4KP::
+* *Release context:* AtGames opened USB external apps after Zen split; community **Legends Unchained** / **Table Manager** left beta with firmware enabling curated installs (300+ tables vetted for 60 FPS).
+* *Workflow:* USB 3.1 drive, local web UI to pick VP Universe backglass/VPX/Serum assets; checksum rejects wrong files; downloads throttled unless VP Universe supporter tier.
+* *Experience:* Chris praises ease vs PC VPX; caveats 1080p-only art, some “mud” tables, author-to-author physics variance (Data East **Guns N’ Roses** LE vs standard cited).
+* *vs Zen on 4KP:* Chris argues VPX visuals still below Zen FX quality despite critics who bash Zen on hardware—targets tables absent from Zen/retail (*Big Bang Bar*, *NBA Fast Break*, *Rock ’n Roll* first downloads).
+* *Limits:* *Cactus Canyon Continued* needs P-ROC (Windows); standalone CC color-DMD fan mod noted without full Continued ruleset.
+
+Smash, Marry, Kill — Pinside 101–200::
+* *Format:* Same rules as episode 304 live stream—**smash** location play, **marry** home collection, **kill** erase title; Chris’s spreadsheet in rank order; duplicates like *Centaur II* skipped; no live chat roasting (vs 304).
+
+Notable Jared picks (polarizing)::
+* *Indy 500 / Elvira / Champion Pub:* Kill _Elvira_; marry _Champion Pub_; smash _Indianapolis 500_ (Chris would garage Indy, smash Elvira).
+* *Beatles / Spooky’s / Pinball Magic:* Marry _Pinball Magic_; kill _Beatles_ (Stern); smash _Spooky’s Halloween_.
+* *DE GNR / Taxi / Road Show:* Kill _Taxi_ (Diner overlap); marry _Road Show_; smash _Guns N’ Roses_.
+* *Monsters / Heist / Tales:* Kill _Monsters_ (Adams Family); marry _Tales from the Crypt_; smash polymorphic _Heist_.
+* *Family Guy / BK2000 / Mystery Castle:* Marry Stern _Family Guy_; kill unplayed _Mystery Castle_; Chris differs on _Black Knight 2000_ depth.
+* *Firepower / GoldenEye / Bride of Pinbot:* Kill _Firepower_ (Chris owns one unrepaired); marry _GoldenEye_.
+* *Space Shuttle vs Flintstones:* Jared garages _Space Shuttle_ over _Flintstones_ (controversial—Chris expected deeper Williams pick).
+* *F-14 Tomcat / Cyclone / Grand Lizard:* Marry _F-14 Tomcat_; kill _Cyclone_; Chris stunned _F-14_ ranks ~#196 on Pinside.
+* *Finale trio:* Marry Rob Zombie’s _Spookacular_; smash _Roller Games_ (stolen-multiball house rules); Chris raves about classic _Meteor_ (Fast Pinball mod / Stern ROM update) while closing the round.
+
+Chris recap — Jared’s “marry” garage (spoken on air)::
+* Chris closes by reading Jared’s **marry** column: _Meteor_, _F-14 Tomcat_, _Haunted House_, _Skateball_, _Terminator 3_, _Royal Rumble_, _Blackout_, _Space Shuttle_, _Spirit_, _Jackbot_, _Safe Cracker_, _Stars_, _Black Knight_, _Stargazer_, _Baywatch_, _Joker Poker_, _Black Hole_, _Kaiju Rumble_, _Johnny Mnemonic_, _GoldenEye_, _Paragon_, _Demolition Man_, _Banzai Run_, _Diner_, _Doctor Who_, _Family Guy_, _Tales from the Crypt_, _Road Show_, _Pinball Magic_, _Champion Pub_—a spread Chris calls fairly balanced compared with round 1.
+
+After SMK & outro::
+* *Sequel poll:* Hosts tease **Pinside 201–300**; ask whether fans want another offline session or live comment abuse.
+* *Pinball Bites tease:* Zen **Judge Dredd** dated **October 22** (not Halloween table); Steam Frame / crossplay chatter—Stern *Portal* in VR wishlist.
 
 == Chat on Discord
 
