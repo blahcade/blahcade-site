@@ -9,14 +9,54 @@ image: assets/images/298-title-card.jpg
 
 == YouTube Summary
 
+Chris and Jared squeeze in a surprise check-in two weeks after episode 297, start with a detour on Netflix's _One Piece_ live-action camp aesthetic, then react to former AtGames marketer Desiree Marsh's Facebook spill (via James Hates Everything) tying VPX-on-4K dreams to why *Zen Studios* protects Williams licensing on the *AtGames* Legends Pinball platform.
 
+The core of the episode walks through Zen's pre-_Pinball Bites_ press release: _World Cup Soccer '94_ leaves all stores April 30 (FIFA renewal economics—not an AtGames divorce), future *Pinball FX* / mature content stops shipping to PlayStation 4 and Xbox One from June 1, mobile _Pinball World_ winds down, and the studio unifies branding (*Pinball FX Midnight*, *Pinball FX Classic*, *Pinball FX Go*) while delisting legacy DLC on some console stores. The hosts separate fan panic from business reality, compare the move to the FarSight multi-platform trap, and note AtGames is conspicuously absent from Zen's announcement.
 
 I WANT ONE!::
 Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
 
 == Episode summary (AI-generated)
 
+Show format & tangents::
+* *Surprise cadence:* Recorded roughly two weeks after 297; both hosts joke about Kevin Smith–style "weekly same-day" podcast discipline versus BlahCade's organic schedule.
+* *_One Piece_ sidebar:* Chris watches the Netflix live-action (not the 1,500-episode anime) and argues the show works by embracing camp, frame-faithful visuals, and a world where everyone's costumes are equally bonkers—contrasted with abandoning _Wednesday_.
 
+AtGames community drama (James Hates Everything)::
+* *Trigger:* A viewer flagged James Hates Everything's video on who AtGames' "real enemies" are, sourced from posts on the unofficial Facebook fan page for users banned from the official AtGames group.
+* *Desiree Marsh:* Former AtGames marketing contact (alongside Mel Kirk on partner comms) posted after her NDA expired; the hosts praise her kindness to BlahCade and point to James' careful summary plus raw thread reading for full context.
+* *VPX beta limbo:* A user asked why native VPX on the 4KP cabinet is still missing; Desiree (not licensing staff) used a hypothetical "company with real-world pinball licenses" to explain why allowing VPX would let unlicensed Williams/Bally tables undermine Zen's deal and spook IP holders—echoing Mel's past frustration with influencers running VPX tables.
+* *Zen's trade-off:* Chris reconstructs why AtGames chose Zen over a VPX-friendly path: table revenue versus cabinet-only sales, early press promises that vanished, and Zen reportedly demanding OTG/VPX workarounds stay off 4K (as on the original HD cabinet).
+* *Limits of the tea:* Most spill focused on employee treatment and community management, not partner strategy; other ex-employees teased June NDA expirations. Hosts would welcome Desiree on-air but not to burn Zen partners or revive legally gray gossip.
+
+World Cup Soccer '94 removal (April 30)::
+* *Not AtGames-specific:* Fans on AtGames-only channels read delisting as "Zen is done with AtGames"; Chris stresses removal is on *all* platforms including PC and consoles.
+* *License window:* Fully FIFA-licensed FX table released October 20, 2022 (~3.5 years); delist gives runway before a likely October 2026 license end.
+* *Economics:* FIFA renewal reportedly among Zen's most expensive deals (hosts compare magnitude to Indiana Jones); one-time actor fees differ from full FIFA brand/striker/livery renewals. Most sales already made—renewal would not pay back.
+* *Buyer reassurance:* Purchasers keep access (like delisted _FX2_ or _Plants vs. Zombies_ DLC); only new sales stop. Hosts urge fence-sitters to buy before discounts in upcoming _Pinball Bites_—praise table flow, accessibility, and soundtrack.
+
+PS4, Xbox One, and mobile sunset::
+* *Press release gist:* Supporting multiple console generations is too costly; new Pinball FX / Pinball M season content ends on PS4 and Xbox One after June 1, 2026 (PS5 ~6 years in; "Project Helix" next-gen rumors noted).
+* *Pinball World:* No further new releases on the mobile app (hosts admit they barely play phone pinball anymore—6-inch screens vs cabinet/PC focus).
+* *FarSight parallel:* Chris applauds cutting legacy platforms (vs eleven Android SKUs and first-iPad support) so engineering can move forward; Zen likely uses player-data thresholds, not gut feel.
+* *PC carryover lesson:* Jared switched to PC in FarSight's Season 2 to escape generational drops; notes GPU upgrades vs rebuying entire libraries; consoles remain valid but vulnerable to this pattern.
+* *Unreal Engine 5:* Theory that sunsetting old consoles ties to UE5 migration—FXVR already UE5; Discord PC community discussing API support and whether old consoles can host unified builds.
+
+Brand unification & store mechanics::
+* *Naming:* _Pinball M_ becomes *Pinball FX Midnight* (PG-13 tone vs scary "M"); Steam _Pinball FX3_ becomes *Pinball FX Classic* with DLC unchanged for cabinet builders on three-screen setups.
+* *Multi-app brand:* Hosts read the plan as one *Pinball FX* brand across several apps (not merging FXVR Classic into a single binary); *Star Wars Pinball VR* unchanged—likely license constraints.
+* *FX3 DLC on consoles:* After May, FX3 DLC less discoverable on platform stores; PS and Switch can still expand libraries via in-game shop (avoiding full game resubmission fees Xbox/PlayStation charge per store change—Norman/Pinball Arcade precedent).
+* *Xbox exception:* Microsoft will not allow in-game purchases for "technical reasons"; FX3 DLC removed entirely from Xbox store in May (date TBD), with discounts beforehand—Steam unchanged because cab community + store policy requires Steam-facing DLC.
+* *Pinball World rename:* Rebrands to *Pinball FX Go* despite no new content—brand alignment only.
+* *FX3→FX carryover:* Hosts hope Zen avoids another non-transfer debacle (Steam FX3 tables didn't migrate; Sony/Xbox/Switch did)—paired with forward-looking platform cuts.
+
+Zen vs AtGames read-through::
+* *Press release omission:* No AtGames mention while trimming platforms; Chris still expects a formal yes/no if Zen ever exits ALP—not silent abandonment.
+* *World Cup ≠ breakup:* Licensing expiry explains one table; separate from Bethesda/4K speculation in 297.
+
+Discord & community::
+* *Spam gates:* Jared added application questions and manual approval after spam floods; low-volume hangout for digital pinball and off-topic lanes (shmups, dance games).
+* *Future episodes:* Hints at more ranking-format shows; thanks viewers for Discord topic ideas.
 
 == Chat on Discord
 
