@@ -1,29 +1,34 @@
 # Agent skill: BlahCade episode post uplift
 
-Use this document when continuing work on **searchable AsciiDoc episode posts** for [blahcadepinball.com](https://www.blahcadepinball.com). Read it at the start of each session before editing `_posts/`.
+Use this document when adding or updating **searchable AsciiDoc episode posts** for [blahcadepinball.com](https://www.blahcadepinball.com). Read it at the start of each session before editing `_posts/`.
 
 ## Mission
 
-Backfill and enrich **podcast** episodes that exist on YouTube (and usually Spotify) but lack full website show notes. The goal is **searchability**—so someone can find *when BlahCade discussed X* without relying on Google indexing raw audio/video.
+Publish and maintain **podcast** episode posts with rich show notes. The goal is **searchability**—so someone can find *when BlahCade discussed X* without relying on Google indexing raw audio/video.
 
 **In scope:** YouTube videos titled `BlahCade Pinball # <number>: <subtitle>`.
 
 **Out of scope:** Channel-only videos (unboxings, tutorials, gameplay clips without the podcast numbering). Do not create posts for those.
 
-**Branch:** Continue on `cursor/episode-skeleton-posts-296-311` (or a successor `cursor/` branch) until merged to `master`.
+**Mode (since Dec 2026):** The **296–311 backfill is merged to `master` and live on the site.** Ongoing work is **one new episode at a time** as the show ships (next expected: **312+**). Use `master` unless Jared asks for a feature branch.
 
 ---
 
-## Current progress (update as you go)
+## Site status (update when episodes ship)
 
-| Status | Episodes |
-|--------|----------|
-| **Exemplar summaries complete** | 296, 297, 298, 299, 301, 302, 303, 304 (×2), 305, 306, 307, 308, 309, 310, 311 |
-| **Complete (transcript unavailable — metadata + handoff only)** | 300 |
-| **Skeleton only** (Spotify/YouTube shell; empty summaries) | — |
-| **Site already had posts before this effort** | ≤295 |
+| Item | State |
+|------|--------|
+| **Backfill 296–311** | **Complete** on production (full notes except where noted below). |
+| **Latest numbered post on site** | **311** (`_posts/2026-11-13-blahcade-311.adoc`). |
+| **Thin / handoff-only post** | **300** — live stream; short notes until YouTube captions are reliably available (`-6NJsDWK0Zg`). |
+| **Episodes ≤295** | Historical posts; uplift style predates 293–311 pattern unless Jared requests a refresh. |
 
-**YouTube numbering:** There is no separate `# 305` video—the channel skips from two `# 304` uploads to `# 306`. The Judge Dredd `# 304` video (`elOe_J19zfw`) is published on the site as **episode 305** / `blahcade-305` so it does not collide with the other `# 304` (SMK at `blahcade-304`).
+### YouTube vs site episode numbers
+
+- There is **no** separate YouTube `# 305` upload. The channel has **two** videos labeled `# 304`; the site uses:
+  - `blahcade-304` — Smash/Marry/Kill top 100 (`_Q-TV6asJj8`)
+  - `blahcade-305` — Judge Dredd + FX VR Steam/PSVR2 (`elOe_J19zfw`, YouTube title still says `# 304`)
+- Do **not** add meta disclaimers about numbering in posts unless Jared asks; keep slugs stable.
 
 ---
 
@@ -32,42 +37,36 @@ Backfill and enrich **podcast** episodes that exist on YouTube (and usually Spot
 ### Post files
 
 - Path: `_posts/YYYY-MM-DD-blahcade-<slug>.adoc`
-- Jekyll permalink: `/:title/` → slug is the filename without date (e.g. `blahcade-297`).
-- Front matter (match existing episodes):
+- Jekyll permalink: `/:title/` → slug is the filename without date (e.g. `blahcade-312`).
+- Front matter (match recent episodes):
 
 ```yaml
 ---
 layout: post
-title:  "BlahCade 297: Is There Beef? Zen vs AtGames"
+title:  "BlahCade 312: <subtitle from YouTube>"
 author: jared
 categories: [episodes]
-image: assets/images/297-title-card.jpg
+image: assets/images/312-title-card.jpg
 ---
 ```
 
 - Title format: `BlahCade <num>: <subtitle>` (drop `Pinball #` from YouTube titles).
-- Title card images: `assets/images/<num>-title-card.jpg` (upstream repo; may not exist locally until pull).
+- Title card images: `assets/images/<num>-title-card.jpg` (may live only on Jared’s machine until committed).
 - AsciiDoc: `:experimental:` immediately after front matter (enables description lists).
-
-### Special slugs
-
-| YouTube title | Filename slug | Notes |
-|---------------|---------------|--------|
-| `# 304: Smash, Marry, Kill the Pinside Top 100` | `blahcade-304` | YouTube-only (no matching Anchor title) |
-| `# 304: Judge Dredd + …` | `blahcade-305` | Site episode **305**; YouTube-only layout |
 
 ### Media sections
 
-**With Spotify audio** (most episodes ≥296):
+**With Spotify audio** (when Anchor RSS has a matching episode):
 
 - `== Watch and listen`
 - `video::<youtube_id>[youtube, width=560, height=315]`
-- Spotify iframe inside `++++` … `++++` (see 291 or committed 296+ posts).
+- Spotify iframe inside `++++` … `++++` (see `_posts/2025-07-28-blahcade-291.adoc` or `_posts/2026-11-13-blahcade-311.adoc`).
 - Podcast directory bullets + `== Thanks for listening`
 
-**YouTube-only** (no matching Anchor RSS episode): **300**, **302**, **304-pinside-top-100**
+**YouTube-only** (no Anchor item, or Jared says skip Spotify):
 
-- `== Watch` only, `== Thanks for watching` (see 293–295, 302 post).
+- `== Watch` + `== Thanks for watching` only.
+- **Examples on site:** 300, 301, 302, 304 (SMK), 305.
 
 Do **not** add `IMPORTANT: No more audio episodes…` to new posts (obsolete after 295; audio resumed on Spotify).
 
@@ -75,7 +74,7 @@ Do **not** add `IMPORTANT: No more audio episodes…` to new posts (obsolete aft
 
 ## AsciiDoc content pattern
 
-Follow **293–295** for tone and structure; **296–297** are the reference implementations for the new backlog.
+Follow **293–295** for tone; use **296–297** and **311** as modern reference implementations.
 
 ### Section order
 
@@ -103,12 +102,13 @@ Topic cluster name::
 
 | Type | Examples | Summary strategy |
 |------|----------|------------------|
-| **Tier / ranking** | 296 | Explain custom tiers + methodology; **Chris’s closing recap lists** are mandatory; do not list all 100+ machines. |
-| **Smash, Marry, Kill** | 304-pinside-top-100, 307 (partial), 310 | **Light notes**; focus on format + **Chris Friebus recap of Jared’s picks**—transcript **last ~15 minutes**. |
-| **Interview (Mel Kirk)** | 311 | Deep blocks by topic; attribute quotes to Mel vs hosts (see 294). |
-| **News / discussion** | 297, 298, 299, 303 | Thread arguments and facts; platform/hardware/licensing threads (see 297). |
+| **Tier / ranking** | 296 | Custom tiers + methodology; **Chris’s closing recap lists** are mandatory; do not list all 100+ machines. |
+| **Smash, Marry, Kill** | 304, 307 (partial), 310 | **Light notes**; format + **Chris’s recap of Jared’s picks** from transcript **last ~15 minutes**. |
+| **Interview (Mel Kirk)** | 294, 311 | Deep blocks by topic; attribute quotes to Mel vs hosts. |
+| **News / discussion** | 297, 298, 299, 301, 303 | Thread arguments and facts; platform/hardware/licensing. |
+| **Live stream** | 300 | Metadata + honest “watch the video” handoff if captions fail; re-uplift when transcript exists. |
 
-Work **one episode per commit** (or small batch) when summaries are large.
+Work **one episode per commit** when summaries are large.
 
 ---
 
@@ -117,8 +117,8 @@ Work **one episode per commit** (or small batch) when summaries are large.
 ### YouTube (canonical video list)
 
 - Channel: https://www.youtube.com/@blahcadepinball/videos
-- Podcast filter: title contains `BlahCade Pinball #`
-- Get `video_id` from URL or `yt-dlp --flat-playlist` if available.
+- Filter: title contains `BlahCade Pinball #`
+- Get `video_id` from URL or playlist tooling when available.
 
 ### Transcripts (required for accurate summaries)
 
@@ -134,61 +134,34 @@ text = " ".join(s.text for s in snippets)
 - Parse the **full** transcript for discussion episodes (~45–80 min).
 - For **S/M/K**, prioritize the **final ~15 minutes** for recap lists; add a short “format” section from the intro.
 
-If transcript fetch fails, say so in the handoff; do not invent table placements or quotes.
+If transcript fetch fails, document the gap in the post; do not invent tier placements, lawsuit details, or guest quotes.
 
 ### Publish dates
 
-- Prefer **Anchor RSS** `pubDate` for post filename dates.
-- Cross-check YouTube `datePublished` when RSS is missing.
-- RSS feed: `https://anchor.fm/s/78f84620/podcast/rss` (iTunes `feedUrl` for show id `1039748922`).
+- Prefer **Anchor RSS** `pubDate` for post filename dates when Spotify exists.
+- Cross-check YouTube `datePublished` for YouTube-only episodes.
+- RSS: `https://anchor.fm/s/78f84620/podcast/rss`
 
-### Spotify embed IDs
+### Spotify embed IDs (optional)
 
 1. Match RSS `<item><title>` to episode.
-2. Open `link` (podcasters.spotify.com episode URL).
+2. Open the Anchor/Spotify episode `link`.
 3. Scrape `open.spotify.com/episode/<id>` from HTML.
-4. Iframe template (match 287–291):
+4. Use the iframe pattern from `_posts/2025-07-28-blahcade-291.adoc`.
 
-```html
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/<ID>?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-```
+Skip this block entirely when the episode is YouTube-only or Jared says not to bother.
 
-Episodes **without** RSS entries stay YouTube-only (see table above).
+### TierMaker (episode 296 reference)
 
-### TierMaker (episode 296 only)
-
-- Hosts publish lists searchable as **“BlahCade”** on https://tiermaker.com
-- Custom tiers: *First in line*, *Soon, please*, *It can wait*, *Scraping the barrel*, *Dream on* (not S/A/B).
-
----
-
-## YouTube ID quick reference (backlog skeletons)
-
-| Ep | File date (verify RSS) | YouTube ID |
-|----|------------------------|------------|
-| 298 | 2026-03-15 | `Y5hBbMu8m90` |
-| 299 | 2026-04-26 | `dQzRFCNDSG8` |
-| 300 | 2026-05-24 | `-6NJsDWK0Zg` |
-| 301 | 2026-06-14 | `uJYLhhmiges` |
-| 302 | 2026-06-28 | `wMPSq36iyRk` |
-| 303 | 2026-07-11 | `pCKVGa8iMzE` |
-| 304 SMK top 100 | 2026-07-26 | `_Q-TV6asJj8` |
-| 305 (YT #304 Judge Dredd) | 2026-08-15 | `elOe_J19zfw` |
-| 306 | 2026-08-30 | `36jqEsEUbKY` |
-| 307 | 2026-09-19 | `ja_0zzeoMrc` |
-| 308 | 2026-10-10 | `7q-e4bAgXyI` |
-| 309 | 2026-10-24 | `7uG01cjSuYk` |
-| 310 | 2026-11-08 | `HwoVFcWOw-s` |
-| 311 | 2026-11-13 | `DEAo6NwgLI4` |
-
-Spotify embeds for 296–311 (except YouTube-only three) are already committed on the branch—do not duplicate work unless fixing IDs.
+- Host lists searchable as **“BlahCade”** on https://tiermaker.com
+- Custom tiers: *First in line*, *Soon, please*, *It can wait*, *Scraping the barrel*, *Dream on*
 
 ---
 
 ## Quality bar
 
 - **Accuracy over completeness**—paraphrase transcript; never fabricate tier placements or guest quotes.
-- **Search-first**—proper nouns (_Judge Dredd_, _Pinball FX_, *AtGames*, *Zen Studios*, Mel Kirk) in `*Label:*` bullets.
+- **Search-first**—proper nouns in `*Label:*` bullets.
 - **Consistent heading:** `== Episode summary (AI-generated)` (hyphenated “AI-generated”).
 - After editing, skim rendered semantics: unclosed `_italic_`, broken `::` lists.
 
@@ -196,9 +169,10 @@ Spotify embeds for 296–311 (except YouTube-only three) are already committed o
 
 ## Git
 
-- Conventional commits: `docs: add show notes for episode 298` (or `feat:` if adding new post files).
-- Stage only `_posts/` (and this `skills.md` when updated)—not unrelated changes.
-- User often pushes via **SourceTree** (PAT); agent push may fail on HTTPS auth—that is OK if they push locally.
+- Work on **`master`** for routine new episodes unless Jared requests a branch.
+- Conventional commits: `docs: add show notes for episode 312`.
+- Stage only `_posts/` (and `skills.md` when updated)—not unrelated changes.
+- Jared often pushes via **SourceTree** (PAT); agent push may fail on HTTPS auth—that is OK if he pushes locally.
 
 ---
 
@@ -208,25 +182,24 @@ Spotify embeds for 296–311 (except YouTube-only three) are already committed o
 |---------|------|
 | `_posts/2025-11-02-blahcade-293.adoc` | AI summary definition-list style |
 | `_posts/2025-12-08-blahcade-294.adoc` | Mel interview depth |
-| `_posts/2026-01-25-blahcade-296.adoc` | Tier/ranking + recap lists exemplar |
-| `_posts/2026-02-23-blahcade-297.adoc` | Discussion / Zen–AtGames exemplar |
-| `_posts/2025-07-28-blahcade-291.adoc` | Spotify + Watch and listen layout |
+| `_posts/2026-01-25-blahcade-296.adoc` | Tier/ranking + recap lists |
+| `_posts/2026-02-23-blahcade-297.adoc` | Discussion / Zen–AtGames |
+| `_posts/2026-11-13-blahcade-311.adoc` | Recent Mel interview + Watch and listen |
+| `_posts/2026-06-14-blahcade-301.adoc` | Live-style + YouTube-only layout |
 
 ---
 
-## Suggested agent workflow (one episode)
+## Workflow: new episode (312+)
 
-1. Read this file + open the target `_posts/YYYY-MM-DD-blahcade-*.adoc`.
-2. Fetch YouTube transcript; note episode type (tier / SMK / interview / discussion).
-3. Draft **YouTube Summary** from description + transcript opening.
-4. Draft **Episode summary** using the type strategy above.
-5. Do not change embeds unless RSS proves an ID wrong.
-6. `git diff` single file; commit with scoped message; user pushes when ready.
+1. Confirm the new `BlahCade Pinball #` video on YouTube; note `video_id` and episode type.
+2. Check Anchor RSS: matching title? → Watch and listen + Spotify; else → Watch only.
+3. Create `_posts/YYYY-MM-DD-blahcade-<num>.adoc` (handle duplicate YouTube numbers with a new slug only if Jared directs—see 304/305 precedent).
+4. Fetch transcript; draft **YouTube Summary** and **Episode summary** per type table above.
+5. Update the **Site status** table in this file (`Latest numbered post`).
+6. Commit on `master` (or branch if requested); Jared deploys the site.
 
 ---
 
-## Handoff checklist
+## Optional follow-up
 
-Update the **Current progress** table at the top when an episode is finished. Note any transcript failures, disputed table names (e.g. auto-caption “Bouncing Around”), or open questions for Jared/Chris.
-
-**Open:** Episode **300** (`-6NJsDWK0Zg`) — YouTube still returned `LIVE_STREAM_OFFLINE` / no caption tracks when show notes were written; post documents that gap explicitly. Re-uplift from transcript if the replay gains captions.
+- **Episode 300:** Re-run transcript fetch on `-6NJsDWK0Zg`; if captions exist, replace handoff-only summary with full notes (same pattern as 301).
