@@ -18,12 +18,12 @@ Backfill and enrich **podcast** episodes that exist on YouTube (and usually Spot
 
 | Status | Episodes |
 |--------|----------|
-| **Exemplar summaries complete** | 296, 297, 298, 299, 302, 303, 304 (×2), 306, 307, 308, 309, 310, 311 |
+| **Exemplar summaries complete** | 296, 297, 298, 299, 301, 302, 303, 304 (×2), 305, 306, 307, 308, 309, 310, 311 |
 | **Complete (transcript unavailable — metadata + handoff only)** | 300 |
 | **Skeleton only** (Spotify/YouTube shell; empty summaries) | — |
 | **Site already had posts before this effort** | ≤295 |
 
-**YouTube numbering gaps:** 301 and 305 do not appear on the channel. **Duplicate #304:** two different videos—use separate permalinks (see below).
+**YouTube numbering:** There is no separate `# 305` video—the channel skips from two `# 304` uploads to `# 306`. The Judge Dredd `# 304` video (`elOe_J19zfw`) is published on the site as **episode 305** / `blahcade-305` so it does not collide with the other `# 304` (SMK at `blahcade-304`).
 
 ---
 
@@ -53,8 +53,8 @@ image: assets/images/297-title-card.jpg
 
 | YouTube title | Filename slug | Notes |
 |---------------|---------------|--------|
-| `# 304: Smash, Marry, Kill the Pinside Top 100` | `blahcade-304-pinside-top-100` | YouTube-only layout (no Spotify in RSS) |
-| `# 304: Judge Dredd + …` | `blahcade-304` | Has Spotify embed |
+| `# 304: Smash, Marry, Kill the Pinside Top 100` | `blahcade-304` | YouTube-only (no matching Anchor title) |
+| `# 304: Judge Dredd + …` | `blahcade-305` | Site episode **305**; YouTube-only layout |
 
 ### Media sections
 
@@ -168,11 +168,12 @@ Episodes **without** RSS entries stay YouTube-only (see table above).
 |----|------------------------|------------|
 | 298 | 2026-03-15 | `Y5hBbMu8m90` |
 | 299 | 2026-04-26 | `dQzRFCNDSG8` |
-| 300 | 2026-07-12 | `-6NJsDWK0Zg` |
+| 300 | 2026-05-24 | `-6NJsDWK0Zg` |
+| 301 | 2026-06-14 | `uJYLhhmiges` |
 | 302 | 2026-06-28 | `wMPSq36iyRk` |
 | 303 | 2026-07-11 | `pCKVGa8iMzE` |
 | 304 SMK top 100 | 2026-07-26 | `_Q-TV6asJj8` |
-| 304 Judge Dredd | 2026-08-15 | `elOe_J19zfw` |
+| 305 (YT #304 Judge Dredd) | 2026-08-15 | `elOe_J19zfw` |
 | 306 | 2026-08-30 | `36jqEsEUbKY` |
 | 307 | 2026-09-19 | `ja_0zzeoMrc` |
 | 308 | 2026-10-10 | `7q-e4bAgXyI` |

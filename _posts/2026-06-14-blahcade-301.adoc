@@ -1,0 +1,70 @@
+---
+layout: post
+title:  "BlahCade 301: Zen's VR Price Hike and New AtGames Lawsuit Info"
+author: jared
+categories: [episodes]
+image: assets/images/301-title-card.jpg
+---
+:experimental:
+
+== YouTube Summary
+
+Another live YouTube session after Streamlabs and routing glitches delayed the start—Chris and Jared use chat-heavy format to walk through Zen’s *Pinball FX VR* DLC price increases (effective 19 July) and then read newly public *AtGames* lawsuit filings Zen filed, most heavily redacted but with a few readable exhibits.
+
+The VR segment debates whether higher prices fund optimization, tournaments, and async multiplayer versus feeling like a Meta-store tax; hosts compare bespoke VR remasters to “lift and shift” ports, quest-line modes (flip limits, duels), and whether hikes foreshadow flat *Pinball FX* pricing. Lawsuit commentary focuses on Mel Kirk’s co-CEO role, AtGames’ “90% installed base” flyer as exhibit material, and Zen’s argument that Magic Pixel, Pinball.net, and originals reduce dependence on Zen builds.
+
+I WANT ONE!::
+Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
+
+== Episode summary (AI-generated)
+
+Live production::
+* *Late start:* Planned live after a clean test two weeks prior; Streamlabs login failures and feed routing forced a new hangout link—hosts note live is “square one” again versus polished edits.
+* *Format:* Long chat Q&A after prepared segments; super chats and Discord cross-post.
+
+Pinball FX VR price hike (from 19 July)::
+* *Single-table Williams (non-licensed add-on):* Holiday-style single SKU (~**$7.99** in US; hosts cite ~**$2** increase on that tier—auto-captions mangled the table name on air).
+* *Two-table licensed Williams packs:* e.g. _Addams Family_, _Twilight Zone_, _Tomb Raider_—**$14.99** (hosts cite ~**50%** rise from ~$9.99–$10.99).
+* *Three-table premium Williams volumes:* **$19.99**—licensed SKUs called out as the steepest jump.
+* *Zen originals:* No standalone non-licensed originals sold in VR yet beyond bundled tables; hosts speculate a future three-pack could move from ~$9.99 toward ~$15 (~$5/table).
+* *Value debate:* Chris/Jared want “major overhauls”—performance optimization, tournaments, social/presence—even if not full real-time multiplayer; Dennis (chat) asks about reverting to single-machine Star Wars–style rooms; hosts call that a downgrade from current multi-table arcades.
+* *VR remaster cost:* Repeat Zen talking point—VR tables need new art/assets, not a flat port; compared unfavorably to Zach-like price hikes without material improvements.
+* *Platform context:* Hikes land after Zen dropped last-gen console/mobile support—hosts tie freed resources to VR/PS5 (and Switch 2 hope).
+* *Canary theory:* Chris wonders if VR increases test reception before flat FX pricing rises in a packed 2027 slate—or if Meta fees drive VR-only adjustments.
+
+VR gameplay sidebar::
+* *Quest lines / challenges:* Jared tries flip-count mode—strategic for tournament thinking but multiball hurts; distance and timed modes preferred over flip caps; hosts invite duel challenges.
+* *Missing flat tables in VR:* Jared wants more non-Williams catalog in headset; chat wants _Circus Voltaire_ and customizable themed floors (Williams vs Universal wings, age-gated *Midnight* “basement”)—hosts unsure Meta/SR ratings allow mixed mature floors.
+
+AtGames lawsuit filings (Chris reads public docs)::
+* *Heavily redacted:* Most exhibits and nine-page licensing agreement unreadable in the dump; hosts infer strategy from visible fragments only.
+* *Zen partner roster:* Filing lists major licensors (NBCUniversal, Fox, Marvel, Lucasfilm, etc.)—Chris speculates Zen argues AtGames partnership could damage those relationships; unconfirmed due to redactions.
+* *Mel Kirk co-CEO:* Court filing lists Mel and Victor Gore as co-CEOs since **January 2026**—hosts note Mel did not mention this on the prior annual interview; push back on AtGames blaming “new CEO” solely for the breakup (Mel + Victor, not Mark Graves).
+* *Transition read:* Chris compares to Disney’s phased executive handoffs—possible Victor exit toward sole Mel CEO by ~2027.
+* *AtGames product breadth:* Zen notes AtGames sells many formats but Zen only ships on **ALP 4KP**—undercuts “we are nothing without Zen.”
+* *Exhibit A:* April 26 AtGames Facebook post claiming ALP makes up **>90%** of their digital pinball installed base—hosts say Zen now weaponizes AtGames’ own marketing.
+* *Other revenue:* Visible text references FarSight, Magic Pixel, Pinball.net, Arcade.net, and AtGames originals (14 titles for America 250, ongoing calendar)—hosts: Magic Pixel may exceed Zen table count on 4KP; Zen tables never in Pinball.net.
+* *Consumer framing:* Repeat buy-for-what-ships-today; AtGames “more coming” marketing vs Zen’s announce-when-ready stance; 4KP clearance speculation (sell remaining Zen stock before delist).
+
+ALP hardware & community chat (abbreviated)::
+* *Control complaints:* Chris rants gamepad vs keyboard split on 4KP—analog plunge/tilt on keyboard, broken nudge mapping on gamepad; ticket filed, unfixed.
+* *Stock rumors:* Chat claims 4KP mostly sold through—only non-Zen SKUs left; hosts wonder if AtGames pivots to TMNT HD-focused lineup.
+* *License chat tangents:* Paramount/Warner merger could slow Williams-adjacent deals (Fox/Disney contact-loss parallel); dream licenses (_Cuphead_, _Xenotilt_ 3D, Wonderland cabinet skepticism).
+
+== Chat on Discord
+
+Join us on our Discord server to chat about the show.
+
+https://discord.gg/c6HmDcQhpq[BlahCade Discord Server]
+
+== Watch
+
+video::uJYLhhmiges[youtube, width=560, height=315]
+
+== Thanks for watching
+
+Thanks for watching this episode: we hope you enjoyed it.
+
+If you want to https://www.blahcadepinball.com/support-the-show.html[Say thanks^] for this episode, click the link to learn how to help the show.
+
+To make your digital pinball cabinet look amazing, why not use our https://www.blahcadepinball.com/backglass.html[Cabinet backbox art^] for your build?

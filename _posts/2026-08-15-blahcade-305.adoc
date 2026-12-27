@@ -1,9 +1,9 @@
 ---
 layout: post
-title:  "BlahCade 304: Judge Dredd + Pinball FX VR is coming to Steam PlayStation VR2"
+title:  "BlahCade 305: Judge Dredd + Pinball FX VR is coming to Steam PlayStation VR2"
 author: jared
 categories: [episodes]
-image: assets/images/304-title-card.jpg
+image: assets/images/305-title-card.jpg
 ---
 :experimental:
 
@@ -50,32 +50,13 @@ Join us on our Discord server to chat about the show.
 
 https://discord.gg/c6HmDcQhpq[BlahCade Discord Server]
 
-== Watch and listen
+== Watch
 
 video::elOe_J19zfw[youtube, width=560, height=315]
 
-And here's the podcast audio:
+== Thanks for watching
 
-++++
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/6pR485i0x8aJGBgsXUV1mg?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-++++
-
-BlahCade is available everywhere good podcasts are hosted:
-
-* https://open.spotify.com/show/0Kw9Ccr7adJdDsF4mBQqSu[Spotify]
-
-* https://podcasts.apple.com/us/podcast/blahcade-podcast/id1039748922?uo=4[Apple Podcasts]
-
-* https://www.breaker.audio/blahcade-podcast[Breaker]
-
-* https://pca.st/jilmqg24[Pocket Casts]
-
-== Thanks for listening
-
-Thanks for watching or listening to this episode: we hope you enjoyed it.
-
-If you liked the episode, please consider leaving a review about the show on https://podcasts.apple.com/au/podcast/blahcade-podcast/id1039748922[Apple Podcasts^].
-Reviews matter, and we appreciate the time you invest in writing them.
+Thanks for watching this episode: we hope you enjoyed it.
 
 If you want to https://www.blahcadepinball.com/support-the-show.html[Say thanks^] for this episode, click the link to learn how to help the show.
 
