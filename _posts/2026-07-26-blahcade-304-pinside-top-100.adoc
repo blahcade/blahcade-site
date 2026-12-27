@@ -9,14 +9,35 @@ image: assets/images/304-title-card.jpg
 
 == YouTube Summary
 
-
+Live stream: Chris runs Jared through **Smash, Marry, Kill** on the Pinside top 100—three ranked machines at a time, no skipping the list. *Smash* means occasional location play; *marry* lands in Jared’s garage; *kill* erases the title from existence. Chat roasts Jared’s hot takes (killing _Harry Potter_ #2, _The Addams Family_, _Eight Ball Deluxe_) while Chris teases a rematch on ranks 101–200.
 
 I WANT ONE!::
 Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
 
 == Episode summary (AI-generated)
 
+Format::
+* *Source:* Pinside top 100 in list order (Chris’s spreadsheet); a few duplicates skipped; live chat could disagree.
+* *Rules:* **Smash** = play on location when available; **marry** = own at home; **kill** = gone forever for everyone.
 
+Cold open (brief)::
+* *Zen designer Deep:* Peter Graffl (Williams physics / Zen originals) reportedly joined *AtGames*—hosts tie to originals vs Magic Pixel engine questions and Zen’s redacted lawsuit response (October 2025 settlement talk, “partnership” wording).
+
+Game highlights (polarizing picks)::
+* *Top of chart:* Smash _Godzilla_, marry _Jaws_, kill _Harry Potter_.
+* *Modern Stern/JJP lean:* Many Sterns killed or smashed; multiple JJP titles married (_Dune_, _King Kong_, _Godfather_, _Dialed In_, _Avatar_, etc.)—hosts joke about Sonic preorder optics.
+* *Williams sacred cows:* Kill _Attack from Mars_ (keep _Medieval Madness_); kill _Lord of the Rings_ but marry _The Hobbit_; kill _Addams Family_ (marry _Avengers_); kill _Fish Tales_; marry _Revenge from Mars_.
+* *Other stingers:* Kill James Bond and _Toy Story 4_; _TMNT_ (2017 Stern) Jared’s most hated; kill _Creature from the Black Lagoon_; smash _Whirlwind_, marry _Bram Stoker’s Dracula_, kill _TNA_.
+
+Closing trios (Chris walks the spreadsheet)::
+* *Aerosmith / Centaur / Flash Gordon:* Marry _Centaur_, kill _Flash Gordon_, smash _Aerosmith_.
+* *Judge Dredd / Kiss / No Good Gofers:* Smash _Judge Dredd_, marry _No Good Gofers_, kill modern _Kiss_.
+* *Pirates Stern / Fathom / High Speed:* Marry _Fathom_, smash _High Speed_ (graphic lost—treated as killed), kill Stern _Pirates_ (already have _Getaway_ lineage).
+* *Ripley’s / Led Zeppelin / Data East Guns N’ Roses:* Smash _Ripley’s_, marry DE _Guns N’ Roses_, kill _Led Zeppelin_.
+
+After the game::
+* *Pinside 101–200:* Both want a sequel (mostly Bally/Williams/Data East “bangers”).
+* *Netherworld _Haunted House_:* Jared reports strong week-one coin drop versus his other route games.
 
 == Chat on Discord
 

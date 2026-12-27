@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "BlahCade 303: Did AtGames Lawsuit Mess With Zen's PInball FX Release Schedule?"
+title:  "BlahCade 303: Did AtGames Lawsuit Mess With Zen's Pinball FX Release Schedule?"
 author: jared
 categories: [episodes]
 image: assets/images/303-title-card.jpg
@@ -9,14 +9,46 @@ image: assets/images/303-title-card.jpg
 
 == YouTube Summary
 
+Chris and Jared reconnect after another scrapped live attempt, celebrate Jared’s deposit on a Jersey Jack _Sonic_ cabinet (inheritance / father’s legacy), and spend most of the episode on *Pinball FX* VR: three new tables, elevator “floors” and performance fixes, and why Mel’s promised ~12 tables for 2026 feel late.
 
+They debate whether Zen is stockpiling DLC while the *AtGames* lawsuit plays out versus pouring effort into a rumored platform game-changer, rip AtGames’ AI-heavy 1776 4K marketing and Dr. Seuss/mobile pivot, and end with Williams 1990s single-table guesses—*_Judge Dredd_* as the frontrunner for Pinball Bites’ next hint.
 
 I WANT ONE!::
 Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
 
 == Episode summary (AI-generated)
 
+Jared — Jersey Jack _Sonic_ & Netherworld::
+* *New machine order:* Standard JJP _Sonic_ (~AUD $18,000)—features identical across trim tiers; topper/busy glass are the upsell. Delivery to Australia estimated around Christmas ± a month or two.
+* *Why now:* Inheritance / tax-return framing after father’s passing; accountant encouraged a legacy purchase (Chris parallels his own “$500 for something fun” _Firepower_ Craigslist story).
+* *_Haunted House_ on location:* Jared’s Gottlieb heading to Netherworld (Brisbane) in a prime spot at $1 AUD/play—first public exposure in ~15–20 years; hopes Pascal Pi80 restoration survives heavy play.
 
+Pinball FX VR — new tables & remodel::
+* *Ports:* _The Princess Bride_, _Goat Simulator_, and _Pacific Rim_ added—Chris had barely played them flat (not on ALP); _Goat Simulator_ tower and _Princess Bride_ especially shine in VR.
+* *_Pacific Rim_ reception:* Chris finds it shot-picky yet rules-light; Jared ranks it near the bottom of FXVR (above only _Sky Pirates_); Glados-like announcer spurs *Portal* port wishes.
+* *Elevator floors:* Non-Williams lobby split by lift with short loads (lazy-load during ride)—replacing open Williams wing with walled segments for future expansion; Wild Card room enlarged; floor memory on relaunch.
+* *Performance & QoL:* Fewer audio-pitch dips on _Indiana Jones_ / _Star Trek: The Next Generation_; audio sliders now show percentages; Chris retuned FXVR, FXVR Classics, and *Star Wars Pinball VR* haptics for consistent levels—Classics lack per-vocal sliders and still run old PFX engine.
+* *Future floors:* Hosts want Marvel / Star Wars themed levels and full migration of VR Classics + licensed tables into one FXVR hub (Mel previously said existing *Star Wars Pinball VR* tables may stay separate).
+
+Pinball FX flat — 2026 release cadence::
+* *Viewer worry:* Only one Williams three-pack (_Diner_ / _Comet_ / _Fire_) so far mid-year vs Mel’s ~12-table year guidance.
+* *Chris forecast:* Likely standalone licensed ’90s Williams in late August (Pinball Bites tease), Halloween/October table, November + December drops—possibly a late-year three-pack to approach 11 tables; fears repeat of a seven-table December dump.
+* *Jared’s counter-theory:* Big Mel “game changer” may be eating engineering time while VR re-sales help cash flow.
+
+AtGames lawsuit & Chris’s “held content” theory::
+* *Suit status:* No new court filings when recorded; Chris reads it as Zen withholding announcements/releases until settlement so AtGames cannot claim half of forthcoming DLC.
+* *Timing:* Lawsuit landed April 2026 just after the Williams pack—hosts speculate tables may already be finished but embargoed; December “content avalanche” still possible.
+* *AtGames contrast:* 1776 4KP Americana promo riddled with AI image errors; pre-order Americana tables + February 2027 “first responders” table; Dr. Seuss PC/mobile spin-up as Zen exits mobile—undercuts “we collapse without Zen” narrative Zen may use in court.
+* *Marketing parallel:* Chris compares AtGames pre-sells to 1980s Canon Pictures foreign-rights posters before scripts exist; warns on Magic Pixel Dr. Seuss “smurf berries” economy.
+
+Next table speculation (’90s Williams / Bally)::
+* *Pinball Bites hint:* Single licensed 1990s Williams—hosts expect *_Judge Dredd_* imminently (FX machine already purchased; worst-kept secret).
+* *Alternates discussed:* _Bram Stoker’s Dracula_ as Halloween pick, _Terminator 2_, _Flintstones_, _Congo_, _The Shadow_, _Corvette_, _Cactus Canyon_ (remake scanning now feasible), _No Fear_, Bally long shots (_Gilligan’s Island_, _Harley-Davidson_, tricky _Doctor Who_ rights).
+* *Future packs:* Chris floats non-licensed packs (_Jack·Bot_, _Radical_, _Pool Sharks_) vs DMD-era volumes (_Circus Voltaire_, _Road Show_, _Tales of the Arabian Nights_, _White Water_ in VR).
+
+Miscellaneous::
+* *LEGO pinball set:* Chris wants the Lego Ideas machine despite mocking a lighted rocker toy—community already selling light kits.
+* *Spotify:* Jared may trial video podcasts on Spotify for future episodes instead of audio-only backfill.
 
 == Chat on Discord
 
