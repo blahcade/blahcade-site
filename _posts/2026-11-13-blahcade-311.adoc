@@ -2,7 +2,7 @@
 layout: post
 title:  "BlahCade 311: State of Zen Studios 2026 with Mel Kirk"
 author: jared
-categories: [episodes]
+categories: [episodes,interviews]
 image: assets/images/311-title-card.jpg
 ---
 :experimental:
