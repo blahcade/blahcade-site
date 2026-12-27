@@ -1,0 +1,39 @@
+---
+layout: post
+title:  "BlahCade 300: Say Hello To Exhibit D, LIVE!!"
+author: jared
+categories: [episodes]
+image: assets/images/300-title-card.jpg
+---
+:experimental:
+
+== YouTube Summary
+
+BlahCade marks episode **300** with a live, unedited YouTube stream—Chris, Jared, and guests on camera for a milestone hangout rather than a polished edit. The episode title frames *Exhibit D*, and the channel description promises discussion of the *AtGames* vs *Zen Studios* lawsuit alongside whatever the audience brings in chat.
+
+Show notes for this episode are shorter than usual: it was a live stream and we do not have a full written recap, so watch the recording for the complete conversation.
+
+I WANT ONE!::
+Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
+
+== Episode summary (AI-generated)
+
+This was BlahCade’s milestone episode 300 live stream on YouTube (unedited, with Chris, Jared, and guests). We did not prepare detailed searchable notes for this recording; the video above is the full reference for what was discussed.
+
+== Chat on Discord
+
+Join us on our Discord server to chat about the show.
+
+https://discord.gg/c6HmDcQhpq[BlahCade Discord Server]
+
+== Watch
+
+video::-6NJsDWK0Zg[youtube, width=560, height=315]
+
+== Thanks for watching
+
+Thanks for watching this episode: we hope you enjoyed it.
+
+If you want to https://www.blahcadepinball.com/support-the-show.html[Say thanks^] for this episode, click the link to learn how to help the show.
+
+To make your digital pinball cabinet look amazing, why not use our https://www.blahcadepinball.com/backglass.html[Cabinet backbox art^] for your build?

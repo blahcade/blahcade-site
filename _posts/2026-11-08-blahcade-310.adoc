@@ -1,0 +1,89 @@
+---
+layout: post
+title:  "BlahCade 310: Smash, Marry, Kill of Pinside Top 200-300!"
+author: jared
+categories: [episodes]
+image: assets/images/310-title-card.jpg
+---
+:experimental:
+
+== YouTube Summary
+
+After comment catch-up on **Quest VPX**, the **Pinball FX Edition** controller, and teardown plans for the **XR MAX**, Chris runs Jared through **Smash, Marry, Kill** on Pinside ranks **201–300**—deep-cut Bally/Gottlieb/Data East territory Jared mostly learned via **VPX standalone**.
+
+Chris closes with full **marry** and **smash** recaps; the on-site lineup wins the coin-drop argument over the home collection.
+
+I WANT ONE!::
+Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
+
+== Episode summary (AI-generated)
+
+Comments (308 follow-up)::
+* *VPX on Quest:* Neither host has finished Quest-native VPX; community compiling/agentic conversion discussed; **FX** / **XR** decks should map in keyboard mode—USB-C haptics may need app support (Kevgret flagged a headset-native path).
+* *FX Edition ergonomics:* Jared demo’d fighting/shmup hand placement—launch beside trackball okay for large hands; unmapped launch can rest as dead button.
+* *Headset charging:* Pass-through power always on; no “charge only below 10%” toggle—hosts note lithium best-practice debate.
+* *XR MAX:* Chris opening panel for guts video; Jared’s **Pinball FX** deck still on Expo firmware quirks.
+
+Smash, Marry, Kill — Pinside 201–300::
+* *Format:* Same three-bucket rules as rounds 1–2; Chris’s spreadsheet (two–three ranks slightly out of order acknowledged); **offline** episode—roast Jared in comments.
+* *Prep:* Jared credits **VPX standalone** for learning many obscure titles before the segment.
+
+Notable Jared picks (polarizing)::
+* *Hook / Starship Troopers / Junkyard:* Kill _Hook_; smash _Starship Troopers_; marry _Junkyard_ (Chris youthful Junkyard optimism).
+* *Bad Cats / Laser War / Frankenstein:* Kill _Bad Cats_ (tournament scoring); smash _Laser War_ (Chris’s first pin); marry _Mary Shelley’s Frankenstein_.
+* *Robo War / Mustang / Gorgar:* Marry _Robo War_; kill Stern _Mustang_; smash _Gorgar_.
+* *Flight 2000 / Mata Hari / No Fear:* Marry _Flight 2000_; kill _Mata Hari_; smash _No Fear_ (Chris: branding “poser” vs gameplay—Town & Country vs Maui & Sons).
+* *NASCAR / Party Zone / Evil Knievel:* Marry regional _NASCAR_ Stern; smash _Party Zone_ (Netherworld route fit); kill _Evil Knievel_ “EM cosplay.”
+* *Genesis / Maverick / Star Wars Trilogy:* Kill _Maverick_ and _Genesis_; marry _Star Wars Trilogy_ (Chris nudges theme over Pepto-Bismol ramps—swap backglass/ramp mods).
+* *Austin Powers:* Instant kill—hosts decry Photoshop playfield and cringe audio.
+* *Gilligan’s Island / BTTF / Lost World JP:* Marry _Gilligan’s Island_; kill _Back to the Future_; smash _Lost World_ (ball-snagger redeems weak sequel).
+* *Gold Wings / Tee’d Off / Space Invaders:* Marry _Space Invaders_ and _Gold Wings_; kill _Tee’d Off_ (annoying gofer vs pink-motorcycle backglass).
+* *Other marry shouts:* _Freddy: A Nightmare on Elm Street_, _Popeye_, _RollerCoaster Tycoon_, _Independence Day_, _Airborne_, _Playboy_.
+
+Chris recap — Jared’s **marry** garage (spoken on air)::
+* _Junkyard_, _Break Shot_, _Frankenstein_, _Robo War_, _Flight 2000_, _Devil’s Dare_, _Strikes and Spares_, _Dungeons & Dragons_, _NASCAR_, _Atlantis_, _Sharky’s Shootout_, _Jungle Lord_, _Future Spa_, _Twister_, _Genie_, _Silver Ball Mania_, _X-Files_, _Star Wars Episode I_, _Star Wars Trilogy_, _Big Hurt_, _Pharaoh’s Countdown_, _Apollo 13_, _Airborne_, _RollerCoaster Tycoon_, _Independence Day_, _The Amazing Spider-Man_, _Freddy: A Nightmare on Elm Street_, _Popeye_, _Gilligan’s Island_, _Playboy_, _Space Invaders_—Chris calls it “okay” but a budget-arcade coin-op.
+
+Chris recap — Jared’s **smash** (location) lineup::
+* _Starship Troopers_, _Last Action Hero_, _Laser War_, _Gorgar_, _No Fear_, _Lethal Weapon 3_, _Eight Ball_, _Playboy_, _Surf ’n Safari_, _Laser Cue_, _Monopoly_, _Party Zone_, _Doctor Dude_, _Sinbad_, _Gladiator_, _RoboCop_, _Galaxy_, _South Park_, _Riverboat Gambler_, _Jokerz!_, _Full Throttle_, _Vector_, _Wipeout_, _Strange Science_, _Police Force_, _Baby Pac-Man_, _Secret Service_, _Dolly Parton_, _Batman_ (Data East), _The Lost World: Jurassic Park_—Chris says he’d rather visit the on-site arcade than Jared’s home row.
+
+After SMK::
+* *No ranks 300–400* (Pinside stops ~320).
+* *Future:* **Marry-or-kill only** Marie Kondo pass on Jared’s cumulative SMK garages (possible “second chance” pulls).
+* *Mel Kirk* interview targeted first half of **December** (Thanksgiving schedule permitting).
+
+== Chat on Discord
+
+Join us on our Discord server to chat about the show.
+
+https://discord.gg/c6HmDcQhpq[BlahCade Discord Server]
+
+== Watch and listen
+
+video::HwoVFcWOw-s[youtube, width=560, height=315]
+
+And here's the podcast audio:
+
+++++
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/6SsyCOaowHbJGFe3RlHQJ6?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+++++
+
+BlahCade is available everywhere good podcasts are hosted:
+
+* https://open.spotify.com/show/0Kw9Ccr7adJdDsF4mBQqSu[Spotify]
+
+* https://podcasts.apple.com/us/podcast/blahcade-podcast/id1039748922?uo=4[Apple Podcasts]
+
+* https://www.breaker.audio/blahcade-podcast[Breaker]
+
+* https://pca.st/jilmqg24[Pocket Casts]
+
+== Thanks for listening
+
+Thanks for watching or listening to this episode: we hope you enjoyed it.
+
+If you liked the episode, please consider leaving a review about the show on https://podcasts.apple.com/au/podcast/blahcade-podcast/id1039748922[Apple Podcasts^].
+Reviews matter, and we appreciate the time you invest in writing them.
+
+If you want to https://www.blahcadepinball.com/support-the-show.html[Say thanks^] for this episode, click the link to learn how to help the show.
+
+To make your digital pinball cabinet look amazing, why not use our https://www.blahcadepinball.com/backglass.html[Cabinet backbox art^] for your build?

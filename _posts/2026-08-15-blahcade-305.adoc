@@ -1,0 +1,63 @@
+---
+layout: post
+title:  "BlahCade 305: Judge Dredd + Pinball FX VR is coming to Steam PlayStation VR2"
+author: jared
+categories: [episodes]
+image: assets/images/305-title-card.jpg
+---
+:experimental:
+
+== YouTube Summary
+
+Chris recovers from nine-mile D23 shifts; Jared debugs Gottlieb EM machines with AI tips. The main news is a short _Pinball Bites_: Williams _Judge Dredd_ finally official (sparse digital footage, fall release), then *Pinball FX* VR coming to SteamVR and PlayStation VR2 as its own app—with repurchase expectations, cross-headset support, and a messy *Star Wars Pinball VR* “X-Arcade compatible” claim that still is not true plug-and-play.
+
+I WANT ONE!::
+Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
+
+== Episode summary (AI-generated)
+
+Physical pinball sidebar::
+* *Jared’s EM fleet:* _Target Alpha_ bonus-ball glitch eased with play; _Eight Ball Deluxe_ drop-target scoring traced to a failing switch capacitor (AI diagnosis praise).
+* *D23:* Chris logged ~9 miles/day managing Disneyland entry teams—not the Honda Center D23 arena show.
+
+Judge Dredd announcement::
+* *Pinball Bites:* Short trailer leaned on the real superpin; little in-game footage—lobby still plus motorcycle sculpt near Deadworld.
+* *Hosts’ table read:* Strong DCS soundtrack; approachable for beginners but deep shot variety; no pop bumpers; humorous modes; Deadworld should spin in Zen (Earthshaker precedent).
+* *Rules notes:* Super Game (two-credit) multiball and “Move Your Car” gore; Jared warns Zen may over-award extra balls versus real meager settings.
+* *Midnight pack:* Both doubt FX Midnight is only for Dredd gore—compare light _Doom_ blood splats.
+* *Re-release debate:* Better physics/lighting/VR vs _Pinball Arcade_; Zen originally worried core fans would reject Williams.
+* *Release guess:* “Fall” → hosts expect ~end of September; optimistic 2026 table count from episode 303 may slide.
+
+Pinball FX VR → Steam & PSVR2::
+* *Separate app:* Not a VR mode inside flat FX—own pinhall economy, tickets, future multiplayer; tables must be bought again (30% cross-grade hopes low; Valve FX3 carryover precedent).
+* *SteamVR:* Not Steam Frame-only; compatible headsets listed later—expect recent PC VR, drop older Quest-class minimums; likely “unthrottled” Quest build with FXVR visuals.
+* *PSVR2:* Content-starved platform; porting cost passed to buyers.
+* *World Cup Soccer ’94:* Steam VR launch may miss delisted FIFA table—vault until next World Cup theorized.
+* *Valve relationship:* Epic early-access grudge theories; Steam VR launch may help future licenses (_Portal_ hopes).
+* *X-Arcade:* PSVR2/Steam should be easier wired from PC/console than standalone Quest; expect new PSVR2 controller dock adapter; Star Wars VR XInput claim still clunky versus FXVR integration.
+
+Platform consolidation wishlist::
+* *Mel promise tension:* Star Wars tables split across apps frustrates hosts—want FXVR Classics + *Star Wars Pinball VR* merged now that elevator floors fixed performance.
+* *Meta entitlements:* FXVR Classics DLC pain on Quest—sunset old apps with a public remaster roadmap.
+* *Upsells:* ColorDMD license fee idea; Zen-hosted pup-pack/backglass animations for cab builders (VPX hassle contrast).
+
+Community poll::
+* *Live vs premiere:* Ask viewers monthly/bimonthly live engagement vs watch-and-comment—no preference counts too.
+
+== Chat on Discord
+
+Join us on our Discord server to chat about the show.
+
+https://discord.gg/c6HmDcQhpq[BlahCade Discord Server]
+
+== Watch
+
+video::elOe_J19zfw[youtube, width=560, height=315]
+
+== Thanks for watching
+
+Thanks for watching this episode: we hope you enjoyed it.
+
+If you want to https://www.blahcadepinball.com/support-the-show.html[Say thanks^] for this episode, click the link to learn how to help the show.
+
+To make your digital pinball cabinet look amazing, why not use our https://www.blahcadepinball.com/backglass.html[Cabinet backbox art^] for your build?

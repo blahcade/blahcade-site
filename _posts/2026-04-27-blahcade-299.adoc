@@ -1,0 +1,110 @@
+---
+layout: post
+title:  "BlahCade 299: Zen and AtGames are No Longer Partners"
+author: jared
+categories: [episodes]
+image: assets/images/299-title-card.jpg
+---
+:experimental:
+
+== YouTube Summary
+
+Chris had drafted a “it’s just slow contract talks” monologue—then woke up to Zen’s formal notice that it is ending its *AtGames* partnership. With Jared on glitchy audio, the hosts read community anger on Discord, Reddit, and the unofficial AtGames Facebook group, push back on “doorstop” despair (especially *TMNT HD+* buyers promised Zen tables that never shipped), and argue the 4K cabinet remains a strong native-play library even without future releases.
+
+Chris offers unconfirmed speculation: COVID-inflated cabinet sales forecasts, IP minimum guarantees, possible unpaid balances, price-doubling on Zen DLC, and AtGames marketing Zen on hardware Zen never agreed to—plus why delisting unpurchased tables may follow. They connect the breakup to Zen’s broader platform consolidation (UE5, Mel’s teased “big” licensing news), preview embargoed Williams VR tables, tease episode 300 live, and revisit Chris’s Magic Pixel open letter with side-by-side playfield art comparisons.
+
+I WANT ONE!::
+Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
+
+== Episode summary (AI-generated)
+
+Zen–AtGames partnership ends::
+* *Announcement timing:* Chris prepared speculation that delays were contract negotiation; Zen’s public breakup landed the next morning and invalidated that segment.
+* *Mel interview context:* Negotiations were clearly underway during the December Mel Kirk BlahCade interview; hosts treat the split as months in the making, not a sudden rug-pull.
+* *Official stance:* Zen positions itself as software vendor only; hosts repeat that table pricing and storefront policy on ALP are AtGames-controlled.
+
+Community reactions the hosts tracked::
+* *Polarized takes:* “AtGames deserved it” versus “I’m done with Zen”; BlahCade notes both sides appear whenever Zen shifts format.
+* *Doorstop fears:* Some owners feel cabinets are worthless without a Zen pipeline; Chris counters that purchased tables remain playable.
+* *TMNT HD+ anger:* Non-4K buyers who expected Zen ports got none—hosts reiterate buying for what is on the machine today, not marketing promises.
+* *Blame allocation:* Zen supplies content; AtGames owns hardware marketing, servers, and store pricing.
+
+Chris’s 4K cabinet posture::
+* *Library size:* Roughly 70 Zen tables installed; missing Williams titles include _Safe Cracker_, _Banzai Run_, and _Circus Voltaire_ (plus the incoming Williams pack).
+* *Still playing:* Recent time on _Wrath of the Elder Gods_ and _Earthshaker_ (surround kit); rediscovered Star Trek tables (_Discovery_ panned).
+* *Native vs OTG:* ~95% native ALP play—prefers AtGames layout (no Zen cabinet-mode plunger zoom); may try Baller Installer / DOF for OTG sound kit with Zen.
+* *Longevity:* USB table backups and offline mode discussed amid sketchy AtGames server reputation; Chris is not rushing offline while the library still satisfies him.
+* *Product verdict:* Still recommends ALP as the most convenient consumer cabinet despite partnership loss.
+
+What might happen to existing Zen tables::
+* *Purchase window theory:* Chris expects a World Cup Soccer–style delist window—buy before removal from store—while owned tables stay playable.
+* *AtGames marketing risk:* Without Zen cooperation, AtGames may still imply Zen titles are available; hosts doubt forthright “no more tables” messaging.
+* *Hardware SKUs:* 4KP “Pro” and Zen-dependent roadmaps treated as dead; HDP and Magic Pixel-only futures leave OTG as the enthusiast escape hatch—compared to Williams leaving _Pinball Arcade_.
+* *Magic Pixel pipeline:* Hosts joke the only salvation is a Gottlieb license (Bobby King / Jay Dunn references)—real-world tables over further Zen port squeezing.
+
+Chris’s unconfirmed breakup theory::
+* *COVID sales bubble:* Arcade1Up-style home-arcade surge inflated AtGames volume promises to Zen and licensors.
+* *75,000-cabinet math:* Twelve limited 5,000-unit skins implied enormous forecasts; actual sales far below—Disney/Universal-style minimum guarantees may leave Zen holding fees to protect IP relationships.
+* *Unpaid bills rumor:* Community threads allege AtGames non-payment; hosts suspect Zen would eat costs rather than anger licensors.
+* *Price doubling:* Zen DLC on ALP reportedly doubled (~$10→$20) then normalized for late tables (_Wrath of the Elder Gods_ ~$5, _Earthshaker_ ~$8)—read as AtGames catching up on owed licensing; parallels Arcade1Up price hikes that angered Zen historically.
+* *“Speak it into existence”:* TMNT HD+ Zen promises, Addams Family “Pro,” and 4KP Pro as possible unilateral AtGames moves that crossed Zen’s line after Mel’s interview.
+* *Ms. Pac-Man royalties:* Pinball News tip—AtGames bought Ms. Pac-Man royalty rights from original creators in 2019; Bandai Namco reportedly ships _Ms. Pac-Mom_ to avoid fees—cited as example of AtGames deal behavior shaping Chris’s belief Zen will deny future upside.
+
+Zen strategy after AtGames::
+* *Consolidation:* Aligns with dropping PS4/Xbox One, mobile, and partner overhead—focus dev resources.
+* *No Zen hardware:* After Arcade1Up and AtGames, hosts doubt Zen builds its own cabinet; DIY/PC/cabinet community remains the path.
+* *UE5 and mystery announcement:* Unreal migration is expected but not “earth-shattering”; Mel’s tease of news on the scale of _Star Wars Pinball_ / original FX launch points to licensing—not a new platform mid–10-year plan.
+* *Revenue control:* ALP revenue capped by hardware install base and partner store rules; studio benefit argument mirrors Jared’s “juice isn’t worth the squeeze.”
+
+Williams VR pack (embargo) & episode 300::
+* *Diner / Comet / Fire:* Press under embargo; release timing discussed (Thursday drop). Chris and Jared still question _Comet_ as a pack pick versus stronger sellers.
+* *_Comet_ VR video:* Zen’s public VR footage shows carnival kids beside the table—hosts call side avatars “nightmare fuel” (worse than _Dr. Dude_); environmental effects disabled in testing.
+* *Episode 300 live:* Planned interactive Saturday (US) / Sunday (AU) stream—Pacific evening target; format needs audience participation; audio issues this episode motivate pre-testing.
+
+Magic Pixel open letter (visual demo)::
+* *Williams baseline:* _Getaway_, _Whirlwind_, _Eight Ball Deluxe_—vibrant guide paths, mid-flipper aim cues.
+* *Magic Pixel examples:* _Cat in the Hat_ clutter; dark _Firefighter Wilderness_ with opaque mid-flipper loop; improved _Police Street Patrol_ road lanes but “coloring book” / AI-art criticism.
+* *Zen guilt examples:* _Alien Isolation_ and _TMNT_ tiny off-tip shots for core features versus _Funhouse_ clarity—modern cluttered Stern/JJP acknowledged but foundational readability still matters.
+* *_Earthshaker_ praise:* Minimal callouts but rich ramp sound cues; alphanumeric busy—Williams “deliver the advertised toy” design ethos tied back to Chris’s solo open-letter episode.
+
+Production & meta::
+* *Recording woes:* Jared’s underwater mic and call lag; Chris’s feed pulses—hosts joke about reviving “60 Seconds of Rage.”
+* *VR gap spreadsheet:* Chris catalogued FX tables absent from VR; wants faster Williams VR parity.
+* *vs X-Arcade:* Chris slightly prefers ALP for social viewing in the living room despite owning X-Arcade behind him.
+
+== Chat on Discord
+
+Join us on our Discord server to chat about the show.
+
+https://discord.gg/c6HmDcQhpq[BlahCade Discord Server]
+
+== Watch and listen
+
+video::dQzRFCNDSG8[youtube, width=560, height=315]
+
+And here's the podcast audio:
+
+++++
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/5oQLtwC2D2QrPmqbVKuzHm?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+++++
+
+BlahCade is available everywhere good podcasts are hosted:
+
+* https://open.spotify.com/show/0Kw9Ccr7adJdDsF4mBQqSu[Spotify]
+
+* https://podcasts.apple.com/us/podcast/blahcade-podcast/id1039748922?uo=4[Apple Podcasts]
+
+* https://www.breaker.audio/blahcade-podcast[Breaker]
+
+* https://pca.st/jilmqg24[Pocket Casts]
+
+== Thanks for listening
+
+Thanks for watching or listening to this episode: we hope you enjoyed it.
+
+If you liked the episode, please consider leaving a review about the show on https://podcasts.apple.com/au/podcast/blahcade-podcast/id1039748922[Apple Podcasts^].
+Reviews matter, and we appreciate the time you invest in writing them.
+
+If you want to https://www.blahcadepinball.com/support-the-show.html[Say thanks^] for this episode, click the link to learn how to help the show.
+
+To make your digital pinball cabinet look amazing, why not use our https://www.blahcadepinball.com/backglass.html[Cabinet backbox art^] for your build?

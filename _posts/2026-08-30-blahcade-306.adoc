@@ -1,0 +1,74 @@
+---
+layout: post
+title:  "BlahCade 306: X-Arcade Arcade2TV-XR MAX Deep Dive"
+author: jared
+categories: [episodes]
+image: assets/images/306-title-card.jpg
+---
+:experimental:
+
+== YouTube Summary
+
+Chris and Jared open with Hiker Cup finals stories (including knocking a top player out on *Far Fella*), then debut **comments on air**—Quest 3 vs Steam VR, whether *Star Wars Pinball VR* needs separate licenses to merge into FXVR, and whether boycotting AtGames tables helps or hurts quality.
+
+The back half is a feature walkthrough of X-Arcade’s **Arcade2TV-XR MAX** ($549 kit / $649 with pedestal pre-order): triple programmable pinball buttons, built-in plunger, USB-C tether to Quest, quieter haptics, and how it compares to the existing Arcade2TV-XR for pinball-only versus MAME users.
+
+I WANT ONE!::
+Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
+
+== Episode summary (AI-generated)
+
+Comments on air::
+* *Quest 3 replacement (Dexter Hugo):* No hands-on with Steam Frame yet—decision hinges on Meta library investment, repurchasing FXVR on Steam, and whether Zen’s PC build beats Quest visuals (hosts doubt photoreal leap).
+* *PC path:* Quest 3 can still PC-link; Steam Frame pitched as standalone “Steam Deck for your head” for large existing Steam libraries.
+* *Star Wars VR in FXVR (Lars Scholes):* Hosts agree Lucasfilm contracts may be per-app SKU; still think a dedicated Star Wars floor + co-branding is negotiable; in-world poster/character opportunities cited.
+* *AtGames boycott (Jambone, Firefighter Urban review):* Chris buys Scott Shelton tables to reward layout/physics fixes (no center post, wider slings) despite AI art; compares early-2000s Stern survival tables to needed reinvestment—wallet boycott valid on art grounds, but total boycott may stall iteration.
+
+Sonic & Magic Pixel context::
+* *Carrie Hardy (JJP Sonic):* Missing Genesis one-up SFX, anticlimactic Eggman defeat—hosts tie to Chris’s Magic Pixel “secret sauce” rant (Medieval Madness callout variety vs flat jackpots).
+
+X-Arcade Arcade2TV-XR MAX::
+* *Naming/positioning:* “XR MAX” bundles Tank Stick–class features + spinners + trackball + two-player + haptics + VR-focused upgrades.
+* *Pricing:* ~$549 without pedestal vs ~$599 for prior Arcade2TV-XR + haptics (~$50 gap); $649 pre-order with pedestal; $699 MSRP noted—Tank Stick upgraders called no-brainer.
+* *Pinball controls:* Three front pin buttons (programmable flippers, nudge, Zen power-ups, *Star Wars* lasers)—placement influenced by BlahCade emails; accessibility/one-hand mapping noted.
+* *Hardware:* Built-in plunger; front spinners (GRS/Thunderstick mods, Disc of Tron push-pull, optional Tron flight stick); auto 4/8-way gate switcher add-on; unified power button; mode toggles replace blind VR gestures.
+* *Connectivity:* USB-C to Quest (~2–3 ms wired) with charge/data/audio; Bluetooth/2.4G/wired; top USB-A for light guns/storage; front headphone out + subwoofer potential; haptic “funk” retuned deeper thunk; coil wine reduced.
+* *Who needs it:* MAME/arcade-heavy users gain most; pinball-only FXVR owners may stay on current XR unless they want dual flipper buttons, USB tether, or VPX button layouts.
+* *Chris:* Engineering sample promised for full review; holiday pre-order timing emphasized.
+
+== Chat on Discord
+
+Join us on our Discord server to chat about the show.
+
+https://discord.gg/c6HmDcQhpq[BlahCade Discord Server]
+
+== Watch and listen
+
+video::36jqEsEUbKY[youtube, width=560, height=315]
+
+And here's the podcast audio:
+
+++++
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/3ux4fxza5yS2P3reg24dpr?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+++++
+
+BlahCade is available everywhere good podcasts are hosted:
+
+* https://open.spotify.com/show/0Kw9Ccr7adJdDsF4mBQqSu[Spotify]
+
+* https://podcasts.apple.com/us/podcast/blahcade-podcast/id1039748922?uo=4[Apple Podcasts]
+
+* https://www.breaker.audio/blahcade-podcast[Breaker]
+
+* https://pca.st/jilmqg24[Pocket Casts]
+
+== Thanks for listening
+
+Thanks for watching or listening to this episode: we hope you enjoyed it.
+
+If you liked the episode, please consider leaving a review about the show on https://podcasts.apple.com/au/podcast/blahcade-podcast/id1039748922[Apple Podcasts^].
+Reviews matter, and we appreciate the time you invest in writing them.
+
+If you want to https://www.blahcadepinball.com/support-the-show.html[Say thanks^] for this episode, click the link to learn how to help the show.
+
+To make your digital pinball cabinet look amazing, why not use our https://www.blahcadepinball.com/backglass.html[Cabinet backbox art^] for your build?

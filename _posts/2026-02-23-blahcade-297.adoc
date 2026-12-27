@@ -1,0 +1,93 @@
+---
+layout: post
+title:  "BlahCade 297: Is There Beef? Zen vs AtGames"
+author: jared
+categories: [episodes]
+image: assets/images/297-title-card.jpg
+---
+:experimental:
+
+== YouTube Summary
+
+Zen shipped the Bethesda table pack to _Pinball FX_ on PC and consoles, but not to the AtGames Legends Pinball 4K platform—so the hosts spend most of this episode separating rumor from contract realities instead of declaring an all-out platform war.
+
+Chris and Jared replay the Bethesda tables after years away, compare the _Pinball M_ gore pass, then walk through why absent AtGames support might be licensing, hardware, marketing timing, or a lingering feud over Mel Kirk's on-show comments and AtGames' "select Zen titles" messaging. They close with custom cabinet backglass updates for the new packs and a status note on Spotify lag versus YouTube-first publishing.
+
+I WANT ONE!::
+Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
+
+== Episode summary (AI-generated)
+
+Why this episode exists::
+* *Bethesda pack platform gap:* When Zen announced the Bethesda collection for _Pinball FX_, the AtGames ALP 4K storefront was not listed alongside Steam, Xbox, PlayStation, and other partners. Viewers tied the omission to Mel Kirk's recent BlahCade interview and flooded the channel with "is there beef?" questions.
+* *Fact-finder format:* Chris frames the show as a shorter, time-crunched check-in (February already flying by) focused on facts rather than panic—no insider Zen or AtGames briefings, just inference from public behavior.
+
+Bethesda pack — gameplay & distribution quirks::
+* *Relearning the tables:* Both hosts had not seriously played the Bethesda set in years. Jared had to relearn layouts; Skyrim still confuses him, Fallout is a blank, while _Doom_ came back quickly because he had logged serious time on it before.
+* *_Pinball M_ vs core FX:* The pack also exists in _Pinball M_ with heavier gore (blood splats, body parts) versus the toned-down FX versions—less extreme than _Wrath of the Elder Gods_, but enough that Chris wants community reports from deep playthroughs (e.g., whether Doom ever vocalizes what "BFG" stands for).
+* *Steam vs Epic headache:* Valve will not sell the same SKU in both _Pinball FX_ and _Pinball M_, which blocks mature tables such as _Camp Bloodbrook_ and _System Shock_ on Steam unless buyers use Epic (where Jared notes Epic customers are "winning" for those SKUs). Meta restrictions on M-rated content on Quest are another annoyance they wish Zen would sidestep by shipping the standard FX tables in VR instead.
+* *VR upside they want:* Jared argues Zen originals and busy Marvel tables (_Spider-Man_, _World War Hulk_, _No Fear_ jump-shot timing) would shine in true 3D VR, similar to how the Godzilla pack rekindled his interest. Chris compares that to Williams tables he has already experienced as real machines.
+
+"Is there beef?" — Zen vs AtGames analysis::
+* *Zen is probably not abandoning ALP 4K:* Chris' anchor fact: if Zen were done with the 4K cabinet entirely, there would be a formal announcement. Silence suggests ongoing software work, not a stealth exit.
+* *Bethesda-specific unknowns:* They openly do not know whether the Bethesda license itself blocks AtGames, whether recent "day-and-date" Zen drops were delayed on the cabinet, or whether AtGames will simply publish when ports are ready.
+* *Who announces what:* Zen supplies software; AtGames controls ALP marketing calendars. Tomb Raider famously hit AtGames PR before Zen acknowledged it—part of why Chris distrusts "announce it and they will come" partner messaging.
+* *Hardware chicken game:* Mel/Zen have long said the ALP should use Qualcomm Snapdragon (as in Quest) instead of Rockchip. Zen already absorbed criticism and engineering cost porting Linux/optimized builds to current silicon; Doom in VR is cited as pushing even Snapdragon hard, let alone Rockchip.
+* *Complex tables expose limits:* They revisit Williams examples (_Banzai Run_ backglass motion, _Scared Stiff_) and Zen originals with heavy animation—content Magic Pixel cannot match on AtGames hardware. Chris cites RTX Pinball's interview with ex-FarSight designer Scott Atkins (now at Magic Pixel) about multiball and effect limits versus Zen's "full ruleset or bust" approach.
+* *HD Plus cabinet twist:* AtGames' Teenage Mutant Ninja Turtles "HD+" model reuses the 4K cabinet shell (DMD, optional surround kit) but ships a 1080p panel, sold around $1,000 via Sam's Club (not AtGames.com). Chris reads it as a downscaled, price-fighter box that runs Magic Pixel 1080p tables—not native 4K Zen tables without another downgrade pass.
+* *"Select Zen titles" marketing:* AtGames said Zen tables *could* run on HD+, never that they *would*. Chris argues Zen should not port flagship tables to underpowered hardware without reciprocal upgrades (Snapdragon 4K). Licensing may also differ: contracts may cover ALP 4K explicitly, not HD+, especially for newly signed FXVR brands (Legendary, etc.).
+* *Cross-buy fears:* They speculate whether HD+ buyers could later upgrade to 4K without rebuying Zen tables—unknown, but a worry given Zen's cross-platform carryover promises (and Steam's refusal to honor transfers).
+* *UK listing confusion:* A UK retailer advertised a TMNT "ALP 4K" at ~£2,100 with copy that said "HD monitor," muddying whether the SKU is mislabeled 4K or mis-specified HD+. Chris urges calm until spec sheets are fixed.
+* *Pricing & "AtGames tax":* Zen DLC on cabinets still has not gone on sale while other ALP content has. Chris thinks AtGames raised prices to absorb licensing overhead; Zen likely still gets its usual cut. Zaccaria pricing parity with Steam is cited as a benchmark.
+* *When to worry:* If the next Williams wave launches everywhere except AtGames without explanation, that is the moment to press Zen and AtGames for answers—not over Bethesda alone.
+
+AtGames communication grudges::
+* *2025 calendar fallout:* Chris believes Zen is still sore about AtGames publishing a Star Wars table schedule (and trumpeting Tomb Raider early) without coordinating. Recent HD+ moves feel like another unilateral partner play.
+
+Pinball M strategy sidebar::
+* *No Pinball M VR:* Both hope Zen never spins a separate mature VR app; _Pinball M_ was an experiment whose modes are merging into core FX. Chris floats FXVR ideas like roped-off adult zones or staircases into age-gated basement rooms (loading-screen tricks compared to _Tomb Raider_'s squeeze corridors).
+
+Chris' cabinet backglass project::
+* *Google Drive drop:* Chris updated alternative backglass art for the Bethesda and Tomb Raider packs (link in the YouTube description: https://drive.google.com/drive/folders/1KlOAHVTm-zz_M9uw30Dmk2eqicK-sCNH[backglass files^]) after disliking Zen's generic key-art treatments.
+* *Design philosophy:* He prefers cinematic or character-driven backglasses (Fallout crashed pinball, Skyrim dragon, Doom color shifts, Han Solo, Goat Simulator goats vs playfield elements on the backbox). Shows side-by-side comparisons with Zen's official art and notes likeness/licensing constraints.
+
+Production notes (X-Arcade / show meta)::
+* *_Doom_ haptics:* Chris calls _Doom_ his favorite of the pack but says it was the hardest X-Arcade haptic profile to tune—launch haptics nearly overdrove transducers until he rebuilt settings around vocal callouts versus the score music ramp.
+* *Audio release lag:* Jared admits he is about two episodes behind posting Spotify audio; the show is YouTube-first (~95% of audience), with declining podcast listenership partly self-inflicted because recent episodes shipped video-only first. He may batch-upload audio when motivated.
+
+== Chat on Discord
+
+Join us on our Discord server to chat about the show.
+
+https://discord.gg/c6HmDcQhpq[BlahCade Discord Server]
+
+== Watch and listen
+
+video::SzpoF3OQoSY[youtube, width=560, height=315]
+
+And here's the podcast audio:
+
+++++
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/27gXOMvI4BRyMEle7FuCch?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+++++
+
+BlahCade is available everywhere good podcasts are hosted:
+
+* https://open.spotify.com/show/0Kw9Ccr7adJdDsF4mBQqSu[Spotify]
+
+* https://podcasts.apple.com/us/podcast/blahcade-podcast/id1039748922?uo=4[Apple Podcasts]
+
+* https://www.breaker.audio/blahcade-podcast[Breaker]
+
+* https://pca.st/jilmqg24[Pocket Casts]
+
+== Thanks for listening
+
+Thanks for watching or listening to this episode: we hope you enjoyed it.
+
+If you liked the episode, please consider leaving a review about the show on https://podcasts.apple.com/au/podcast/blahcade-podcast/id1039748922[Apple Podcasts^].
+Reviews matter, and we appreciate the time you invest in writing them.
+
+If you want to https://www.blahcadepinball.com/support-the-show.html[Say thanks^] for this episode, click the link to learn how to help the show.
+
+To make your digital pinball cabinet look amazing, why not use our https://www.blahcadepinball.com/backglass.html[Cabinet backbox art^] for your build?

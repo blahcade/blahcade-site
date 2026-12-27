@@ -1,0 +1,91 @@
+---
+layout: post
+title:  "BlahCade 296: Which Remaining Bally/Williams Are Likely Coming to Pinball FX?"
+author: jared
+categories: [episodes]
+image: assets/images/296-title-card.jpg
+---
+:experimental:
+
+== YouTube Summary
+
+Chris and Jared work through **122 remaining Bally/Williams tables** (1979–1998) that are still absent from _Pinball FX_, sorting each title by how likely it is to arrive in Zen's ecosystem—not by whether the game is objectively "good."
+
+The episode is built around five BlahCade **TierMaker** lists (search "BlahCade" on https://tiermaker.com[tiermaker.com^]); the hosts use custom tiers such as *First in line*, *Soon, please*, *It can wait*, *Scraping the barrel*, and *Dream on* instead of letter grades. They close by reading out their combined "starters" and "bench," and invite viewers to publish their own lists so the show can react next time.
+
+I WANT ONE!::
+Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
+
+== Episode summary (AI-generated)
+
+Premise & scope::
+* *122 unreleased titles:* The hosts cite 122 Bally/Williams machines from 1979–1998 that still are not in _Pinball FX_ (roughly double the number already shipped in the modern Williams program), then rank likelihood—not table quality.
+* *Five TierMaker passes:* Gameplay is split across five published TierMaker templates by manufacturing era (early Bally, Bally Midway, Williams solid-state peaks, and a final 18-table Bally 1988–1998 straggler list). Chris shares screen while Jared assigns tiers in real time.
+
+Custom tiers (what they mean)::
+* *First in line:* Tables they want/hope to see in roughly the **next two years**, paced against Zen's real-world release cadence (about eight or nine Williams-class drops per year).
+* *Soon, please:* Still very likely in _Pinball FX_, but hedged lower than *First in line* because only a few slots exist each year.
+* *It can wait:* Coin-flip territory—could happen, but not a priority bet.
+* *Scraping the barrel:* Low-run, obscure, or "we bought everything else" catalogue fillers.
+* *Dream on:* Licensing rarity, vanishingly small production, or tables the hosts doubt Zen will ever prioritize (including some FarSight-era licensing headaches).
+
+Ranking factors they keep returning to::
+* *Production counts & rarity:* Low unit runs (Defender, Atlantis, Warlock, and similar) get pushed toward *Dream on* or *Scraping the barrel* even when the art looks interesting.
+* *Licensing:* Examples include 1979 _Star Trek_ (doable but dated), _Mr. and Mrs. Pac-Man_ (fun/unique but costly license), and Paramount-era titles where existing deals may accelerate a port.
+* *Emulation clusters:* Chris argues Zen tends to batch tables that share hardware—e.g., seeing _Centaur_ implies _Eight Ball Deluxe_ is in the same pipeline; _Space Shuttle_-era System 11 discussions show up beside _Sorcerer_, _Comet_, and _Firepower_ talk.
+* *Personal experience gaps:* They repeatedly flag blind spots on machines neither host has played and ask commenters/TierMaker voters to supply field data.
+
+Notable placements (examples from the conversation)::
+* *Early Bally highlights:* _Centaur_ and _Eight Ball Deluxe_ land in *First in line*; _Mr. and Mrs. Pac-Man_ also finishes in *First in line* after a licensing-cost debate; many widebody early-1980s Bally titles soak in *Scraping the barrel*.
+* *Williams ascendancy:* _High Speed_ and the System 11 wave spark debate; _Cyclone_ and _Jackbot_ end up *Soon, please* (with _Jackbot_ explicitly positioned as eclipsing _Pinbot_ once ported); _Terminator 2: Judgment Day_ is *First in line* with a nod to prior Mel Kirk interview hints.
+* *WPC / '90s swing:* _Johnny Mnemonic_, _Mousing Around_, and _Doctor Who_ earn *First in line* chatter; _Demolition Man_ stays *Soon, please*; Chris recounts _Dirty Harry_'s Clint Eastwood voice-session story while keeping the table in the "soon" bucket.
+* *Late-list reshuffle:* Jared pushes _Grand Lizard_, _Big Guns_, and _Riverboat Gambler_ down from *Soon, please* into *It can wait* because community demand feels thin—nostalgia notwithstanding for _Big Guns_.
+
+Chris Friebus recap — "First in line" (18 tables)::
+* *Starters list:* _Centaur_, _Eight Ball Deluxe_, _Harlem Globetrotters on Tour_, _Xenon_, _Fathom_, _Mr. and Mrs. Pac-Man_, _Lost World_, _Blackwater 100_, _Johnny Mnemonic_, _Dracula (Bally)_, _Terminator 2: Judgment Day_, _Diner_, _F-14 Tomcat_, _Bouncing Around_ (as Chris names it in the closing roll call), _Doctor Who_, _Judge Dredd_, _Cactus Canyon_, and _Indy 500_ (Williams).
+* *Release math:* Chris notes 18 picks ≈ nine tables per year for two years—matching their stated Zen throughput target.
+
+Chris Friebus recap — "Soon, please" bench (20 tables)::
+* *Alternates list:* _Sorcerer_, _Space Shuttle_, _Comet_, _Firepower_, _Black Knight_, _Gorgar_, _Fireball Classic_, _Party Animal_, _Dungeons & Dragons_, _Strange Science_, _High Speed_, _Cyclone_, _Rollergames_, _Demolition Man_, _Jackbot_, _Congo_, _Dirty Harry_, _Bally Game Show_, _The Shadow_, and _NBA Fastbreak_.
+* *Flex slots:* Either tier can swap based on licensing discoveries, PCB/emulation batching, or Zen deciding a "bench" title is easier to source than a *First in line* pick.
+
+Community follow-up::
+* *Play along:* Viewers should clone the BlahCade TierMaker templates (requires a free account so lists are visible), publish rankings, and treat that as the episode's comment thread.
+* *Next episode:* The hosts plan to aggregate audience lists—possibly averaging community tiers—and call out disagreements, especially for tables neither Chris nor Jared has played in person.
+
+== Chat on Discord
+
+Join us on our Discord server to chat about the show.
+
+https://discord.gg/c6HmDcQhpq[BlahCade Discord Server]
+
+== Watch and listen
+
+video::fUE_3tcwaN4[youtube, width=560, height=315]
+
+And here's the podcast audio:
+
+++++
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/2JaymvtQfxEky720aLmGK6?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+++++
+
+BlahCade is available everywhere good podcasts are hosted:
+
+* https://open.spotify.com/show/0Kw9Ccr7adJdDsF4mBQqSu[Spotify]
+
+* https://podcasts.apple.com/us/podcast/blahcade-podcast/id1039748922?uo=4[Apple Podcasts]
+
+* https://www.breaker.audio/blahcade-podcast[Breaker]
+
+* https://pca.st/jilmqg24[Pocket Casts]
+
+== Thanks for listening
+
+Thanks for watching or listening to this episode: we hope you enjoyed it.
+
+If you liked the episode, please consider leaving a review about the show on https://podcasts.apple.com/au/podcast/blahcade-podcast/id1039748922[Apple Podcasts^].
+Reviews matter, and we appreciate the time you invest in writing them.
+
+If you want to https://www.blahcadepinball.com/support-the-show.html[Say thanks^] for this episode, click the link to learn how to help the show.
+
+To make your digital pinball cabinet look amazing, why not use our https://www.blahcadepinball.com/backglass.html[Cabinet backbox art^] for your build?
