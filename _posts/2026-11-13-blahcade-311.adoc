@@ -9,14 +9,94 @@ image: assets/images/311-title-card.jpg
 
 == YouTube Summary
 
+Chris opens with a hard boundary: the active lawsuit is off the table, so this is a policy-and-pipeline interview rather than legal commentary. Mel Kirk returns for the annual *State of Zen* check-in roughly a year after founder Zsolt’s retirement left Mel and Victor as co-CEOs—a year defined by platform consolidation, repricing, layoffs, and a deliberate pivot toward *sustainability* over maximum SKU sprawl.
 
+The conversation spans Mel’s first Chicago Pinball Expo (including the *Pinball FX* VR controller booth), deep *X-Arcade* integration plans (analog nudge, Williams special buttons, two-stage flippers), the surprise *Bump* commercial virtual-cabinet partnership, VR growth on Meta plus SteamVR and PSVR2, and a wide licensing pass: dormant Fox tables, music and comedy gaps, Holy Grail dreams, and a still-in-progress “wild card” deal Mel would not over-hype again.
 
 I WANT ONE!::
 Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
 
 == Episode summary (AI-generated)
 
+Show framing::
+* *Lawsuit silence:* Chris warns viewers upfront that Mel will not discuss the active litigation; the hosts point to standard legal advice for why a client stays quiet mid-case.
+* *Annual rhythm:* Roughly seven or eight years of year-end Mel interviews; scheduling now starts as early as June because Mel’s calendar keeps filling.
 
+Pinball Expo & industry pulse::
+* *Mel’s first Expo:* Despite Zen staff attending before, Mel had never gone; he played extensively, toured homebrew, and networked across Stern, Jersey Jack, Spooky, American, Multimorphic, and others—calling digital pinball “alive and well.”
+* *Energy overload:* Mel’s post-Expo debrief reportedly inspired so many ideas that the team joked he described “a decade of work.”
+* *Young players:* He highlights many kids on the show floor as evidence of a coming generation of pinball fans.
+* *AI & creation:* Mel notes tech (including AI tooling) changing creator and company workflows at unprecedented speed—exciting and scary, but lowering barriers for passionate hobbyists.
+
+Player growth & marketing::
+* *Pinball FX platform:* Mel cites about **3 million players** on the current *Pinball FX* platform iteration, versus roughly **60–70 million lifetime downloads** across the franchise since 2007; *Pinball FX Midnight* (formerly M) crossed about **1 million players**.
+* *Organic spikes:* Free-to-install PC/console plus premium VR sees returning users when new tables drop; mobile still performs despite reduced support.
+* *Marketing team:* Zen is assembling a “superpowered” marketing group Mel hopes will amplify organic growth once fully switched on.
+
+X-Arcade *Pinball FX Edition* controller::
+* *Branding rationale:* Zen wanted a differentiated, studio-endorsed pin controller in X-Arcade’s lineup after helping shape the first organic community effort.
+* *Collaborative design:* Ideas flowed both ways—tournament player Sean Grant, host feedback, and even an Apple Vision Pro–using ophthalmologist at Expo contributed tweaks.
+* *Analog nudge:* Confirmed in active development; target is launch or a near-term patch (today’s builds are digital nudge only).
+* *Two-stage flipper:* Supported on **all tables at ship** and on **future FX VR tables**; whether *flat* FX (console/PC) gets it is **not promised yet**—Zen wants clear purchase incentives for the hardware.
+* *Williams/Bally extras:* Special side buttons should work out of the box without manual mapping; directive is “support to the max” per table quirks (_Getaway_ stick-shift joystick mapping, magnet-save tables like _Women’s Valley_ called out).
+* *Delisted tables:* _World Cup Soccer_ magnet-save support is a goal for buyers who own retired SKUs, but Mel will not commit to timing.
+* *SSF & hall-effect flippers:* Hosts praise tactile features; Mel ties deep integration to VR first, with flat FX enhancements still TBD.
+
+Bump commercial virtual cabs::
+* *Who they are:* France/Europe “upstart” **Bump** (Thomas) approached Zen; Thomas visited Budapest while Mel finally met him at Expo.
+* *Hardware positioning:* High-end, high-power commercial virtual pin aimed at locations—what Mel calls everything Zen wants for showcasing *Pinball FX*.
+* *Chris’s unit:* Chris has a Bump cab in his garage (Zen-linked commercial test); home sales happen but **commercial locations remain the focus**.
+* *Business models:* Configurable for coins, cardless, or all-you-can-play fee structures; Zen/Bump/licensors share live digital telemetry to learn what works.
+* *COVID reset:* Zen’s pre-pandemic location experiments paused when venues closed; Bump revives that thread with a aligned partner.
+* *Table rotation:* Early vision of ~three launch tables with rotating catalogs still informs options, now multiplied by venue type.
+
+CEO transition & studio sustainability::
+* *Leadership:* Founder Zsolt retired (~15 Sep 2025); Mel and Victor became co-CEOs (~one year before this taping).
+* *Mel’s theme:* **Sustainability**—each *Pinball FX* surface (Midnight, Go, VR, core) must be maintainable across SDK churn without unsustainable sprawl.
+* *Platform cuts:* PS4 and Xbox One sunset; mobile support paused for now; “Zen Pinball” branding retired in favor of unified *Pinball FX* naming.
+* *Pricing cleanup:* Repricing aimed to make packs and upgrades comprehensible after years of confusing structures.
+* *Content shortfall:* Public layoffs/restructures reduced capacity; licensing minimum guarantees and cash allocation shifted 2025’s planned release volume.
+* *Industry outlook:* Mel expects more studio pain and closures through **2027** despite pockets of success; end-of-year timing is especially volatile.
+* *THQ Nordic:* Parent support praised; Zen keeps indie spirit but gains policies/procedures that Mel calls a luxury in today’s market.
+
+Nintendo Switch & non-pinball work::
+* *Dev kits secured:* Nintendo Switch kits arrived after major effort; Nintendo’s curated ecosystem noted positively.
+* *Pinball timeline:* A **non-pinball Nintendo project** currently consumes those kits; **pinball on Switch** is planned once that wraps—no near date, but “somewhere in our future.”
+* *Separate announcement:* Zen still ships non-pinball games; Mel expects a related reveal around **January–February** (dancing around details).
+
+VR strategy (*Pinball FX VR*)::
+* *Why VR:* Engaged buyers, internal enthusiasm (“studio nepotism”), and immersive room-scale moments like the _Homeworld_ environment statues.
+* *Market contrast:* Broader VR headwinds versus pinball’s approachable, low-motion-sickness profile on headsets.
+* *Expansion:* Strong on Meta; branching to **Valve/SteamVR** and **PSVR2** despite Sony winding down headset support—driven by existing player base.
+* *Legacy apps:* _Star Wars Pinball VR_ stays standalone (fan cave DNA); _Pinball VR Classic_ **not** currently roadmaped into FX VR—community feedback may shift that.
+* *Port backlog priority:* **Williams tables lacking VR** top request list ahead of bringing old spin-off apps wholesale into FX VR.
+* *Dream theming:* Mel fantasizes Marvel floors (X-Mansion, Fantastic Four tower) when budgets allow; IP spend must balance spectacle vs ROI.
+* *Social multiplayer:* Visit-a-friend’s-arcade (Mighty Coconut–style) remains a **massive** infrastructure bet; Mel has not seen demand loud enough to justify scope—hosts encouraged to signal harder.
+* *Midnight / M-rated in VR:* Mixing mature *Pinball FX Midnight* content into existing FX VR would likely force rating changes on platforms that already purchased the family-skewed app—no separate “18+ floor” today.
+* *Chris’s FXVR tournaments:* Weekly table focus and leaderboards on the show; Mel unsure on custom VR tournament telemetry.
+
+Licensing & catalog politics::
+* *Hype discipline:* Mel avoids repeating past over-promises; alive conversations stay alive without guaranteed dates.
+* *Fox / Balls of Glory / Aliens vs Pinball:* “Not a dead topic”—Zen wants these back; **Archer** likely excluded due to Fox complications; other AvP/Balls tables remain possible.
+* *Stranger Things (Netflix Arcade):* **Netflix-only for now.**
+* *Music tables:* Mel and staff strongly want band/music pinball but rights (likeness, masters, bands) remain painfully complex; ties to _The Crow_ soundtrack enthusiasm.
+* *Comedy IPs:* Chris lists _Beavis and Butt-Head_, _Monty Python_, _The Office_, _Clerks_, etc.; Mel admits comedy rarely leads internal pitch meetings—more _Midnight_-style rude humor was explored then abandoned for other directions.
+* *Back-catalog ports:* Goal to bring anything not yet on modern *Pinball FX*; _Bethesda_ pack cited as 2025 success; **Portal** and other legacy deals stall when counterparties lack approval bandwidth—backward cross-buy still “impossible” in many cases.
+* *World Cup Soccer return:* Mel thinks a reissue **without FIFA marks** is more realistic than restoring full branding; community may accept imperfect authenticity.
+* *My Little Pony exit:* Chris notes the table leaving the ecosystem (never reaching VR); Mel says licenses lapse for many confidential business reasons—Apple Arcade / *Zen Pinball Party* / Hasbro triangle cited for family SKUs like Garfield and DreamWorks.
+* *Holy Grails (Mel):* Prior list (_Fifth Element_, _Starship Troopers_, _Congo_, Williams _Game of Thrones_, _Lord of the Rings_) still stands; **new addition: _The Crow_** (soundtrack-driven; Mel chatted with a VPX table author on Discord).
+* *In production tease:* Mel says **one item from his Holy Grail list is already in production**—community guesswork encouraged without naming which.
+* *Chris’s grails:* NBA Fastbreak and Roller Games still his perennial asks.
+
+Zen identity & sequels::
+* *Five-table studio demo reel (Mel’s picks):* _Infinity Gauntlet_, _Excalibur_, _Star Wars: Starfighter Assault_, _Camp Bloodbrook_ (_Midnight_), and free Williams _Fish Tales_—showing Marvel peak, classic Zen original era, licensed Star Wars ambition, mature SKU, and mass-market Williams love.
+* *Sorcerer’s Lair sequel:* Mel pushes co-CEO Victor (original designer) to build a follow-up in spare time—universe “could be expanded.”
+* *Rockstar thought experiment:* Mel jokes unlimited budget means Nintendo/Pokémon everywhere plus GTA-scale packaging—pure fantasy.
+
+2026 outlook::
+* *Mystery megadeal:* Last year’s “wild card” milestone deal is **still in progress**, not cancelled—complicated long-lead negotiations; Mel promises nicer surprises with tempered expectations.
+* *Announce cadence:* Prefers **earlier** month-to-month lead time before launches when business timing allows (versus two-week drop culture).
+* *Closing:* Hosts may squeeze one more 2025 episode; plan to ping Mel again starting July.
 
 == Chat on Discord
 
