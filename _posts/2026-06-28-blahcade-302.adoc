@@ -1,0 +1,56 @@
+---
+layout: post
+title:  "BlahCade 302: Playing Pinball Demos for Cult of Pin and Fallosophy"
+author: jared
+categories: [episodes]
+image: assets/images/302-title-card.jpg
+---
+:experimental:
+
+== YouTube Summary
+
+
+
+I WANT ONE!::
+Help support the show by purchasing X-Arcade gear through our affiliate link: https://shop.xgaming.com/?sca_ref=971
+
+== Episode summary (AI-generated)
+
+
+
+== Chat on Discord
+
+Join us on our Discord server to chat about the show.
+
+https://discord.gg/c6HmDcQhpq[BlahCade Discord Server]
+
+== Watch and listen
+
+video::wMPSq36iyRk[youtube, width=560, height=315]
+
+And here's the podcast audio:
+
+++++
+<!-- TODO: Spotify embed iframe (open.spotify.com/embed/episode/...) -->
+++++
+
+BlahCade is available everywhere good podcasts are hosted:
+
+* https://open.spotify.com/show/0Kw9Ccr7adJdDsF4mBQqSu[Spotify]
+
+* https://podcasts.apple.com/us/podcast/blahcade-podcast/id1039748922?uo=4[Apple Podcasts]
+
+* https://www.breaker.audio/blahcade-podcast[Breaker]
+
+* https://pca.st/jilmqg24[Pocket Casts]
+
+== Thanks for listening
+
+Thanks for watching or listening to this episode: we hope you enjoyed it.
+
+If you liked the episode, please consider leaving a review about the show on https://podcasts.apple.com/au/podcast/blahcade-podcast/id1039748922[Apple Podcasts^].
+Reviews matter, and we appreciate the time you invest in writing them.
+
+If you want to https://www.blahcadepinball.com/support-the-show.html[Say thanks^] for this episode, click the link to learn how to help the show.
+
+To make your digital pinball cabinet look amazing, why not use our https://www.blahcadepinball.com/backglass.html[Cabinet backbox art^] for your build?
